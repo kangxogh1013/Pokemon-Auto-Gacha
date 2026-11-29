@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 356,
-  "updatedAt": "2026-11-28T21:07:50.626Z",
+  "totalPulls": 357,
+  "updatedAt": "2026-11-29T02:05:01.721Z",
   "lastPull": {
-    "id": 254,
-    "name": "sceptile",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/254.png",
+    "id": 101,
+    "name": "electrode",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/101.png",
     "types": [
-      "grass"
+      "electric"
     ],
-    "totalStats": 530,
-    "grade": "SR",
-    "pulledAt": "2026-11-28T21:07:50.626Z"
+    "totalStats": 490,
+    "grade": "R",
+    "pulledAt": "2026-11-29T02:05:01.721Z"
   },
   "pulls": [
+    {
+      "id": 101,
+      "name": "electrode",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/101.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-11-29T02:05:01.721Z"
+    },
     {
       "id": 254,
       "name": "sceptile",
@@ -114,18 +125,6 @@
       "totalStats": 355,
       "grade": "N",
       "pulledAt": "2026-11-26T03:13:11.499Z"
-    },
-    {
-      "id": 566,
-      "name": "archen",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/566.png",
-      "types": [
-        "rock",
-        "flying"
-      ],
-      "totalStats": 401,
-      "grade": "R",
-      "pulledAt": "2026-11-25T20:42:37.902Z"
     }
   ],
   "pokemon": {
@@ -594,6 +593,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-23T06:00:56.565Z",
       "lastPulledAt": "2026-10-23T06:00:56.565Z"
+    },
+    "101": {
+      "id": 101,
+      "name": "electrode",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/101.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-11-29T02:05:01.721Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-29T02:05:01.721Z",
+      "lastPulledAt": "2026-11-29T02:05:01.721Z"
     },
     "106": {
       "id": 106,

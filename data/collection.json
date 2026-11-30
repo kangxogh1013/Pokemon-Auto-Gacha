@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 359,
-  "updatedAt": "2026-11-29T18:46:47.831Z",
+  "totalPulls": 360,
+  "updatedAt": "2026-11-30T00:54:51.983Z",
   "lastPull": {
-    "id": 970,
-    "name": "glimmora",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/970.png",
+    "id": 96,
+    "name": "drowzee",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/96.png",
     "types": [
-      "rock",
-      "poison"
+      "psychic"
     ],
-    "totalStats": 525,
-    "grade": "SR",
-    "pulledAt": "2026-11-29T18:46:47.831Z"
+    "totalStats": 328,
+    "grade": "N",
+    "pulledAt": "2026-11-30T00:54:51.983Z"
   },
   "pulls": [
+    {
+      "id": 96,
+      "name": "drowzee",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/96.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 328,
+      "grade": "N",
+      "pulledAt": "2026-11-30T00:54:51.983Z"
+    },
     {
       "id": 970,
       "name": "glimmora",
@@ -116,17 +126,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-11-27T04:13:52.120Z"
-    },
-    {
-      "id": 252,
-      "name": "treecko",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/252.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 310,
-      "grade": "N",
-      "pulledAt": "2026-11-26T22:06:19.073Z"
     }
   ],
   "pokemon": {
@@ -580,6 +579,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-18T21:48:26.515Z",
       "lastPulledAt": "2026-10-18T21:48:26.515Z"
+    },
+    "96": {
+      "id": 96,
+      "name": "drowzee",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/96.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 328,
+      "grade": "N",
+      "pulledAt": "2026-11-30T00:54:51.983Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-30T00:54:51.983Z",
+      "lastPulledAt": "2026-11-30T00:54:51.983Z"
     },
     "99": {
       "id": 99,

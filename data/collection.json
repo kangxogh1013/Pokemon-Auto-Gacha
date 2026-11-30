@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 360,
-  "updatedAt": "2026-11-30T00:54:51.983Z",
+  "totalPulls": 361,
+  "updatedAt": "2026-11-30T09:40:10.802Z",
   "lastPull": {
-    "id": 96,
-    "name": "drowzee",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/96.png",
+    "id": 792,
+    "name": "lunala",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/792.png",
     "types": [
-      "psychic"
+      "psychic",
+      "ghost"
     ],
-    "totalStats": 328,
-    "grade": "N",
-    "pulledAt": "2026-11-30T00:54:51.983Z"
+    "totalStats": 680,
+    "grade": "SSR",
+    "pulledAt": "2026-11-30T09:40:10.802Z"
   },
   "pulls": [
+    {
+      "id": 792,
+      "name": "lunala",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/792.png",
+      "types": [
+        "psychic",
+        "ghost"
+      ],
+      "totalStats": 680,
+      "grade": "SSR",
+      "pulledAt": "2026-11-30T09:40:10.802Z"
+    },
     {
       "id": 96,
       "name": "drowzee",
@@ -115,17 +128,6 @@
       "totalStats": 464,
       "grade": "R",
       "pulledAt": "2026-11-27T13:59:22.430Z"
-    },
-    {
-      "id": 492,
-      "name": "shaymin-land",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/492.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-11-27T04:13:52.120Z"
     }
   ],
   "pokemon": {
@@ -3663,6 +3665,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-23T11:21:12.256Z",
       "lastPulledAt": "2026-11-23T11:21:12.256Z"
+    },
+    "792": {
+      "id": 792,
+      "name": "lunala",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/792.png",
+      "types": [
+        "psychic",
+        "ghost"
+      ],
+      "totalStats": 680,
+      "grade": "SSR",
+      "pulledAt": "2026-11-30T09:40:10.802Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-30T09:40:10.802Z",
+      "lastPulledAt": "2026-11-30T09:40:10.802Z"
     },
     "799": {
       "id": 799,

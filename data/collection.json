@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 364,
-  "updatedAt": "2026-12-02T09:29:01.015Z",
+  "totalPulls": 365,
+  "updatedAt": "2026-12-03T11:59:18.357Z",
   "lastPull": {
-    "id": 744,
-    "name": "rockruff",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/744.png",
+    "id": 278,
+    "name": "wingull",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/278.png",
     "types": [
-      "rock"
+      "water",
+      "flying"
     ],
-    "totalStats": 280,
+    "totalStats": 270,
     "grade": "N",
-    "pulledAt": "2026-12-02T09:29:01.015Z"
+    "pulledAt": "2026-12-03T11:59:18.357Z"
   },
   "pulls": [
+    {
+      "id": 278,
+      "name": "wingull",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/278.png",
+      "types": [
+        "water",
+        "flying"
+      ],
+      "totalStats": 270,
+      "grade": "N",
+      "pulledAt": "2026-12-03T11:59:18.357Z"
+    },
     {
       "id": 744,
       "name": "rockruff",
@@ -115,17 +128,6 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-11-28T21:07:50.626Z"
-    },
-    {
-      "id": 915,
-      "name": "lechonk",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/915.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 254,
-      "grade": "N",
-      "pulledAt": "2026-11-28T13:19:09.571Z"
     }
   ],
   "pokemon": {
@@ -1456,10 +1458,10 @@
       "totalStats": 270,
       "grade": "N",
       "pulledAt": "2026-09-26T12:26:54.100Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-26T12:26:54.100Z",
-      "lastPulledAt": "2026-09-26T12:26:54.100Z"
+      "lastPulledAt": "2026-12-03T11:59:18.357Z"
     },
     "279": {
       "id": 279,

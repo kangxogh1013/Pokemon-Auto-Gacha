@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 366,
-  "updatedAt": "2026-12-04T07:48:48.766Z",
+  "totalPulls": 367,
+  "updatedAt": "2026-12-04T16:31:10.301Z",
   "lastPull": {
-    "id": 286,
-    "name": "breloom",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/286.png",
+    "id": 640,
+    "name": "virizion",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/640.png",
     "types": [
       "grass",
       "fighting"
     ],
-    "totalStats": 460,
-    "grade": "R",
-    "pulledAt": "2026-12-04T07:48:48.766Z"
+    "totalStats": 580,
+    "grade": "SR",
+    "pulledAt": "2026-12-04T16:31:10.301Z"
   },
   "pulls": [
+    {
+      "id": 640,
+      "name": "virizion",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/640.png",
+      "types": [
+        "grass",
+        "fighting"
+      ],
+      "totalStats": 580,
+      "grade": "SR",
+      "pulledAt": "2026-12-04T16:31:10.301Z"
+    },
     {
       "id": 286,
       "name": "breloom",
@@ -118,17 +130,6 @@
       "totalStats": 540,
       "grade": "SR",
       "pulledAt": "2026-11-29T10:17:52.036Z"
-    },
-    {
-      "id": 101,
-      "name": "electrode",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/101.png",
-      "types": [
-        "electric"
-      ],
-      "totalStats": 490,
-      "grade": "R",
-      "pulledAt": "2026-11-29T02:05:01.721Z"
     }
   ],
   "pokemon": {
@@ -2899,6 +2900,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-21T22:35:14.495Z",
       "lastPulledAt": "2026-10-21T22:35:14.495Z"
+    },
+    "640": {
+      "id": 640,
+      "name": "virizion",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/640.png",
+      "types": [
+        "grass",
+        "fighting"
+      ],
+      "totalStats": 580,
+      "grade": "SR",
+      "pulledAt": "2026-12-04T16:31:10.301Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-04T16:31:10.301Z",
+      "lastPulledAt": "2026-12-04T16:31:10.301Z"
     },
     "644": {
       "id": 644,

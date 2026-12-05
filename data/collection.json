@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 369,
-  "updatedAt": "2026-12-05T04:42:01.323Z",
+  "totalPulls": 370,
+  "updatedAt": "2026-12-05T13:50:41.335Z",
   "lastPull": {
-    "id": 456,
-    "name": "finneon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/456.png",
+    "id": 565,
+    "name": "carracosta",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/565.png",
     "types": [
-      "water"
+      "water",
+      "rock"
     ],
-    "totalStats": 330,
-    "grade": "N",
-    "pulledAt": "2026-12-05T04:42:01.323Z"
+    "totalStats": 495,
+    "grade": "R",
+    "pulledAt": "2026-12-05T13:50:41.335Z"
   },
   "pulls": [
+    {
+      "id": 565,
+      "name": "carracosta",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/565.png",
+      "types": [
+        "water",
+        "rock"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-05T13:50:41.335Z"
+    },
     {
       "id": 456,
       "name": "finneon",
@@ -117,17 +130,6 @@
       "totalStats": 680,
       "grade": "SSR",
       "pulledAt": "2026-11-30T09:40:10.802Z"
-    },
-    {
-      "id": 96,
-      "name": "drowzee",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/96.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 328,
-      "grade": "N",
-      "pulledAt": "2026-11-30T00:54:51.983Z"
     }
   ],
   "pokemon": {
@@ -2590,6 +2592,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-10T18:00:28.248Z",
       "lastPulledAt": "2026-10-10T18:00:28.248Z"
+    },
+    "565": {
+      "id": 565,
+      "name": "carracosta",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/565.png",
+      "types": [
+        "water",
+        "rock"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-05T13:50:41.335Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-05T13:50:41.335Z",
+      "lastPulledAt": "2026-12-05T13:50:41.335Z"
     },
     "566": {
       "id": 566,

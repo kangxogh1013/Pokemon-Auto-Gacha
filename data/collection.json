@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 370,
-  "updatedAt": "2026-12-05T13:50:41.335Z",
+  "totalPulls": 371,
+  "updatedAt": "2026-12-05T21:41:08.750Z",
   "lastPull": {
-    "id": 565,
-    "name": "carracosta",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/565.png",
+    "id": 673,
+    "name": "gogoat",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/673.png",
     "types": [
-      "water",
-      "rock"
+      "grass"
     ],
-    "totalStats": 495,
-    "grade": "R",
-    "pulledAt": "2026-12-05T13:50:41.335Z"
+    "totalStats": 531,
+    "grade": "SR",
+    "pulledAt": "2026-12-05T21:41:08.750Z"
   },
   "pulls": [
+    {
+      "id": 673,
+      "name": "gogoat",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/673.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 531,
+      "grade": "SR",
+      "pulledAt": "2026-12-05T21:41:08.750Z"
+    },
     {
       "id": 565,
       "name": "carracosta",
@@ -118,18 +128,6 @@
       "totalStats": 425,
       "grade": "R",
       "pulledAt": "2026-11-30T22:55:30.520Z"
-    },
-    {
-      "id": 792,
-      "name": "lunala",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/792.png",
-      "types": [
-        "psychic",
-        "ghost"
-      ],
-      "totalStats": 680,
-      "grade": "SSR",
-      "pulledAt": "2026-11-30T09:40:10.802Z"
     }
   ],
   "pokemon": {
@@ -3180,6 +3178,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-12T07:29:35.255Z",
       "lastPulledAt": "2026-10-12T07:29:35.255Z"
+    },
+    "673": {
+      "id": 673,
+      "name": "gogoat",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/673.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 531,
+      "grade": "SR",
+      "pulledAt": "2026-12-05T21:41:08.750Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-05T21:41:08.750Z",
+      "lastPulledAt": "2026-12-05T21:41:08.750Z"
     },
     "674": {
       "id": 674,

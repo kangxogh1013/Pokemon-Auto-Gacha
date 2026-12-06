@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 371,
-  "updatedAt": "2026-12-05T21:41:08.750Z",
+  "totalPulls": 372,
+  "updatedAt": "2026-12-06T02:47:37.775Z",
   "lastPull": {
-    "id": 673,
-    "name": "gogoat",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/673.png",
+    "id": 219,
+    "name": "magcargo",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/219.png",
     "types": [
-      "grass"
+      "fire",
+      "rock"
     ],
-    "totalStats": 531,
-    "grade": "SR",
-    "pulledAt": "2026-12-05T21:41:08.750Z"
+    "totalStats": 430,
+    "grade": "R",
+    "pulledAt": "2026-12-06T02:47:37.775Z"
   },
   "pulls": [
+    {
+      "id": 219,
+      "name": "magcargo",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/219.png",
+      "types": [
+        "fire",
+        "rock"
+      ],
+      "totalStats": 430,
+      "grade": "R",
+      "pulledAt": "2026-12-06T02:47:37.775Z"
+    },
     {
       "id": 673,
       "name": "gogoat",
@@ -117,17 +130,6 @@
       "totalStats": 300,
       "grade": "N",
       "pulledAt": "2026-12-01T11:40:31.934Z"
-    },
-    {
-      "id": 192,
-      "name": "sunflora",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/192.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 425,
-      "grade": "R",
-      "pulledAt": "2026-11-30T22:55:30.520Z"
     }
   ],
   "pokemon": {
@@ -1196,6 +1198,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-16T06:51:51.964Z",
       "lastPulledAt": "2026-09-16T06:51:51.964Z"
+    },
+    "219": {
+      "id": 219,
+      "name": "magcargo",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/219.png",
+      "types": [
+        "fire",
+        "rock"
+      ],
+      "totalStats": 430,
+      "grade": "R",
+      "pulledAt": "2026-12-06T02:47:37.775Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-06T02:47:37.775Z",
+      "lastPulledAt": "2026-12-06T02:47:37.775Z"
     },
     "224": {
       "id": 224,

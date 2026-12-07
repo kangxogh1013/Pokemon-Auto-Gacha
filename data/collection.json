@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 375,
-  "updatedAt": "2026-12-07T01:16:48.961Z",
+  "totalPulls": 376,
+  "updatedAt": "2026-12-07T09:58:25.356Z",
   "lastPull": {
-    "id": 341,
-    "name": "corphish",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/341.png",
+    "id": 724,
+    "name": "decidueye",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/724.png",
     "types": [
-      "water"
+      "grass",
+      "ghost"
     ],
-    "totalStats": 308,
-    "grade": "N",
-    "pulledAt": "2026-12-07T01:16:48.961Z"
+    "totalStats": 530,
+    "grade": "SR",
+    "pulledAt": "2026-12-07T09:58:25.356Z"
   },
   "pulls": [
+    {
+      "id": 724,
+      "name": "decidueye",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/724.png",
+      "types": [
+        "grass",
+        "ghost"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-07T09:58:25.356Z"
+    },
     {
       "id": 341,
       "name": "corphish",
@@ -115,18 +128,6 @@
       "totalStats": 580,
       "grade": "SR",
       "pulledAt": "2026-12-04T16:31:10.301Z"
-    },
-    {
-      "id": 286,
-      "name": "breloom",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/286.png",
-      "types": [
-        "grass",
-        "fighting"
-      ],
-      "totalStats": 460,
-      "grade": "R",
-      "pulledAt": "2026-12-04T07:48:48.766Z"
     }
   ],
   "pokemon": {
@@ -3457,6 +3458,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-26T19:27:43.936Z",
       "lastPulledAt": "2026-09-26T19:27:43.936Z"
+    },
+    "724": {
+      "id": 724,
+      "name": "decidueye",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/724.png",
+      "types": [
+        "grass",
+        "ghost"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-07T09:58:25.356Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-07T09:58:25.356Z",
+      "lastPulledAt": "2026-12-07T09:58:25.356Z"
     },
     "731": {
       "id": 731,

@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 374,
-  "updatedAt": "2026-12-06T19:12:57.870Z",
+  "totalPulls": 375,
+  "updatedAt": "2026-12-07T01:16:48.961Z",
   "lastPull": {
-    "id": 253,
-    "name": "grovyle",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/253.png",
+    "id": 341,
+    "name": "corphish",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/341.png",
     "types": [
-      "grass"
+      "water"
     ],
-    "totalStats": 405,
-    "grade": "R",
-    "pulledAt": "2026-12-06T19:12:57.870Z"
+    "totalStats": 308,
+    "grade": "N",
+    "pulledAt": "2026-12-07T01:16:48.961Z"
   },
   "pulls": [
+    {
+      "id": 341,
+      "name": "corphish",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/341.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 308,
+      "grade": "N",
+      "pulledAt": "2026-12-07T01:16:48.961Z"
+    },
     {
       "id": 253,
       "name": "grovyle",
@@ -116,18 +127,6 @@
       "totalStats": 460,
       "grade": "R",
       "pulledAt": "2026-12-04T07:48:48.766Z"
-    },
-    {
-      "id": 278,
-      "name": "wingull",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/278.png",
-      "types": [
-        "water",
-        "flying"
-      ],
-      "totalStats": 270,
-      "grade": "N",
-      "pulledAt": "2026-12-03T11:59:18.357Z"
     }
   ],
   "pokemon": {
@@ -1736,10 +1735,10 @@
       "totalStats": 308,
       "grade": "N",
       "pulledAt": "2026-10-08T10:57:38.961Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-08T10:57:38.961Z",
-      "lastPulledAt": "2026-11-22T08:36:23.920Z"
+      "lastPulledAt": "2026-12-07T01:16:48.961Z"
     },
     "343": {
       "id": 343,

@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 377,
-  "updatedAt": "2026-12-07T23:45:33.340Z",
+  "totalPulls": 378,
+  "updatedAt": "2026-12-08T08:41:11.007Z",
   "lastPull": {
-    "id": 713,
-    "name": "avalugg",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/713.png",
+    "id": 82,
+    "name": "magneton",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/82.png",
     "types": [
-      "ice"
+      "electric",
+      "steel"
     ],
-    "totalStats": 514,
-    "grade": "SR",
-    "pulledAt": "2026-12-07T23:45:33.340Z"
+    "totalStats": 465,
+    "grade": "R",
+    "pulledAt": "2026-12-08T08:41:11.007Z"
   },
   "pulls": [
+    {
+      "id": 82,
+      "name": "magneton",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/82.png",
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "totalStats": 465,
+      "grade": "R",
+      "pulledAt": "2026-12-08T08:41:11.007Z"
+    },
     {
       "id": 713,
       "name": "avalugg",
@@ -115,17 +128,6 @@
       "totalStats": 330,
       "grade": "N",
       "pulledAt": "2026-12-05T04:42:01.323Z"
-    },
-    {
-      "id": 90,
-      "name": "shellder",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/90.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 305,
-      "grade": "N",
-      "pulledAt": "2026-12-04T23:29:55.952Z"
     }
   ],
   "pokemon": {
@@ -531,6 +533,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-08T22:43:03.319Z",
       "lastPulledAt": "2026-10-08T22:43:03.319Z"
+    },
+    "82": {
+      "id": 82,
+      "name": "magneton",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/82.png",
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "totalStats": 465,
+      "grade": "R",
+      "pulledAt": "2026-12-08T08:41:11.007Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-08T08:41:11.007Z",
+      "lastPulledAt": "2026-12-08T08:41:11.007Z"
     },
     "84": {
       "id": 84,

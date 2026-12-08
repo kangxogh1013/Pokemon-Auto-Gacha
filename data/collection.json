@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 378,
-  "updatedAt": "2026-12-08T08:41:11.007Z",
+  "totalPulls": 379,
+  "updatedAt": "2026-12-08T20:55:35.980Z",
   "lastPull": {
-    "id": 82,
-    "name": "magneton",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/82.png",
+    "id": 572,
+    "name": "minccino",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/572.png",
     "types": [
-      "electric",
-      "steel"
+      "normal"
     ],
-    "totalStats": 465,
-    "grade": "R",
-    "pulledAt": "2026-12-08T08:41:11.007Z"
+    "totalStats": 300,
+    "grade": "N",
+    "pulledAt": "2026-12-08T20:55:35.980Z"
   },
   "pulls": [
+    {
+      "id": 572,
+      "name": "minccino",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/572.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-08T20:55:35.980Z"
+    },
     {
       "id": 82,
       "name": "magneton",
@@ -117,17 +127,6 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-12-05T13:50:41.335Z"
-    },
-    {
-      "id": 456,
-      "name": "finneon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/456.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 330,
-      "grade": "N",
-      "pulledAt": "2026-12-05T04:42:01.323Z"
     }
   ],
   "pokemon": {
@@ -2714,6 +2713,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-21T15:37:58.751Z",
       "lastPulledAt": "2026-11-21T15:37:58.751Z"
+    },
+    "572": {
+      "id": 572,
+      "name": "minccino",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/572.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-08T20:55:35.980Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-08T20:55:35.980Z",
+      "lastPulledAt": "2026-12-08T20:55:35.980Z"
     },
     "573": {
       "id": 573,

@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 379,
-  "updatedAt": "2026-12-08T20:55:35.980Z",
+  "totalPulls": 380,
+  "updatedAt": "2026-12-09T05:29:48.051Z",
   "lastPull": {
-    "id": 572,
-    "name": "minccino",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/572.png",
+    "id": 741,
+    "name": "oricorio-baile",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/741.png",
     "types": [
-      "normal"
+      "fire",
+      "flying"
     ],
-    "totalStats": 300,
-    "grade": "N",
-    "pulledAt": "2026-12-08T20:55:35.980Z"
+    "totalStats": 476,
+    "grade": "R",
+    "pulledAt": "2026-12-09T05:29:48.051Z"
   },
   "pulls": [
+    {
+      "id": 741,
+      "name": "oricorio-baile",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/741.png",
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "totalStats": 476,
+      "grade": "R",
+      "pulledAt": "2026-12-09T05:29:48.051Z"
+    },
     {
       "id": 572,
       "name": "minccino",
@@ -115,18 +128,6 @@
       "totalStats": 531,
       "grade": "SR",
       "pulledAt": "2026-12-05T21:41:08.750Z"
-    },
-    {
-      "id": 565,
-      "name": "carracosta",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/565.png",
-      "types": [
-        "water",
-        "rock"
-      ],
-      "totalStats": 495,
-      "grade": "R",
-      "pulledAt": "2026-12-05T13:50:41.335Z"
     }
   ],
   "pokemon": {
@@ -3599,6 +3600,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-23T16:53:15.252Z",
       "lastPulledAt": "2026-09-23T16:53:15.252Z"
+    },
+    "741": {
+      "id": 741,
+      "name": "oricorio-baile",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/741.png",
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "totalStats": 476,
+      "grade": "R",
+      "pulledAt": "2026-12-09T05:29:48.051Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-09T05:29:48.051Z",
+      "lastPulledAt": "2026-12-09T05:29:48.051Z"
     },
     "743": {
       "id": 743,

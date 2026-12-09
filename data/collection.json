@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 380,
-  "updatedAt": "2026-12-09T05:29:48.051Z",
+  "totalPulls": 381,
+  "updatedAt": "2026-12-09T19:21:57.852Z",
   "lastPull": {
-    "id": 741,
-    "name": "oricorio-baile",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/741.png",
+    "id": 3,
+    "name": "venusaur",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png",
     "types": [
-      "fire",
-      "flying"
+      "grass",
+      "poison"
     ],
-    "totalStats": 476,
-    "grade": "R",
-    "pulledAt": "2026-12-09T05:29:48.051Z"
+    "totalStats": 525,
+    "grade": "SR",
+    "pulledAt": "2026-12-09T19:21:57.852Z"
   },
   "pulls": [
+    {
+      "id": 3,
+      "name": "venusaur",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-09T19:21:57.852Z"
+    },
     {
       "id": 741,
       "name": "oricorio-baile",
@@ -117,17 +129,6 @@
       "totalStats": 430,
       "grade": "R",
       "pulledAt": "2026-12-06T02:47:37.775Z"
-    },
-    {
-      "id": 673,
-      "name": "gogoat",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/673.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 531,
-      "grade": "SR",
-      "pulledAt": "2026-12-05T21:41:08.750Z"
     }
   ],
   "pokemon": {
@@ -162,6 +163,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-15T21:41:20.683Z",
       "lastPulledAt": "2026-10-15T21:41:20.683Z"
+    },
+    "3": {
+      "id": 3,
+      "name": "venusaur",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-09T19:21:57.852Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-09T19:21:57.852Z",
+      "lastPulledAt": "2026-12-09T19:21:57.852Z"
     },
     "11": {
       "id": 11,

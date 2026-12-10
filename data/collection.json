@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 381,
-  "updatedAt": "2026-12-09T19:21:57.852Z",
+  "totalPulls": 382,
+  "updatedAt": "2026-12-10T08:27:59.885Z",
   "lastPull": {
-    "id": 3,
-    "name": "venusaur",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png",
+    "id": 1001,
+    "name": "wo-chien",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1001.png",
     "types": [
-      "grass",
-      "poison"
+      "dark",
+      "grass"
     ],
-    "totalStats": 525,
+    "totalStats": 570,
     "grade": "SR",
-    "pulledAt": "2026-12-09T19:21:57.852Z"
+    "pulledAt": "2026-12-10T08:27:59.885Z"
   },
   "pulls": [
+    {
+      "id": 1001,
+      "name": "wo-chien",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1001.png",
+      "types": [
+        "dark",
+        "grass"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-10T08:27:59.885Z"
+    },
     {
       "id": 3,
       "name": "venusaur",
@@ -117,18 +129,6 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-12-06T10:59:41.612Z"
-    },
-    {
-      "id": 219,
-      "name": "magcargo",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/219.png",
-      "types": [
-        "fire",
-        "rock"
-      ],
-      "totalStats": 430,
-      "grade": "R",
-      "pulledAt": "2026-12-06T02:47:37.775Z"
     }
   ],
   "pokemon": {
@@ -4877,6 +4877,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-16T17:51:56.977Z",
       "lastPulledAt": "2026-10-16T17:51:56.977Z"
+    },
+    "1001": {
+      "id": 1001,
+      "name": "wo-chien",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1001.png",
+      "types": [
+        "dark",
+        "grass"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-10T08:27:59.885Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-10T08:27:59.885Z",
+      "lastPulledAt": "2026-12-10T08:27:59.885Z"
     },
     "1008": {
       "id": 1008,

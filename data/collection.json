@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 382,
-  "updatedAt": "2026-12-10T08:27:59.885Z",
+  "totalPulls": 383,
+  "updatedAt": "2026-12-11T01:56:08.157Z",
   "lastPull": {
-    "id": 1001,
-    "name": "wo-chien",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1001.png",
+    "id": 827,
+    "name": "nickit",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/827.png",
     "types": [
-      "dark",
-      "grass"
+      "dark"
     ],
-    "totalStats": 570,
-    "grade": "SR",
-    "pulledAt": "2026-12-10T08:27:59.885Z"
+    "totalStats": 245,
+    "grade": "N",
+    "pulledAt": "2026-12-11T01:56:08.157Z"
   },
   "pulls": [
+    {
+      "id": 827,
+      "name": "nickit",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/827.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 245,
+      "grade": "N",
+      "pulledAt": "2026-12-11T01:56:08.157Z"
+    },
     {
       "id": 1001,
       "name": "wo-chien",
@@ -118,17 +128,6 @@
       "totalStats": 405,
       "grade": "R",
       "pulledAt": "2026-12-06T19:12:57.870Z"
-    },
-    {
-      "id": 321,
-      "name": "wailord",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/321.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 500,
-      "grade": "SR",
-      "pulledAt": "2026-12-06T10:59:41.612Z"
     }
   ],
   "pokemon": {
@@ -4004,10 +4003,10 @@
       "totalStats": 245,
       "grade": "N",
       "pulledAt": "2026-10-10T13:34:37.209Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-10T13:34:37.209Z",
-      "lastPulledAt": "2026-10-10T13:34:37.209Z"
+      "lastPulledAt": "2026-12-11T01:56:08.157Z"
     },
     "832": {
       "id": 832,

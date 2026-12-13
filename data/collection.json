@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 386,
-  "updatedAt": "2026-12-13T01:24:24.390Z",
+  "totalPulls": 387,
+  "updatedAt": "2026-12-13T14:54:12.962Z",
   "lastPull": {
-    "id": 758,
-    "name": "salazzle",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/758.png",
+    "id": 604,
+    "name": "eelektross",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/604.png",
     "types": [
-      "poison",
-      "fire"
+      "electric"
     ],
-    "totalStats": 480,
-    "grade": "R",
-    "pulledAt": "2026-12-13T01:24:24.390Z"
+    "totalStats": 515,
+    "grade": "SR",
+    "pulledAt": "2026-12-13T14:54:12.962Z"
   },
   "pulls": [
+    {
+      "id": 604,
+      "name": "eelektross",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/604.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 515,
+      "grade": "SR",
+      "pulledAt": "2026-12-13T14:54:12.962Z"
+    },
     {
       "id": 758,
       "name": "salazzle",
@@ -118,17 +128,6 @@
       "totalStats": 465,
       "grade": "R",
       "pulledAt": "2026-12-08T08:41:11.007Z"
-    },
-    {
-      "id": 713,
-      "name": "avalugg",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/713.png",
-      "types": [
-        "ice"
-      ],
-      "totalStats": 514,
-      "grade": "SR",
-      "pulledAt": "2026-12-07T23:45:33.340Z"
     }
   ],
   "pokemon": {
@@ -2930,6 +2929,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-21T06:59:30.667Z",
       "lastPulledAt": "2026-09-21T06:59:30.667Z"
+    },
+    "604": {
+      "id": 604,
+      "name": "eelektross",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/604.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 515,
+      "grade": "SR",
+      "pulledAt": "2026-12-13T14:54:12.962Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-13T14:54:12.962Z",
+      "lastPulledAt": "2026-12-13T14:54:12.962Z"
     },
     "612": {
       "id": 612,

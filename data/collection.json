@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 385,
-  "updatedAt": "2026-12-12T09:22:17.491Z",
+  "totalPulls": 386,
+  "updatedAt": "2026-12-13T01:24:24.390Z",
   "lastPull": {
-    "id": 641,
-    "name": "tornadus-incarnate",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/641.png",
+    "id": 758,
+    "name": "salazzle",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/758.png",
     "types": [
-      "flying"
+      "poison",
+      "fire"
     ],
-    "totalStats": 580,
-    "grade": "SR",
-    "pulledAt": "2026-12-12T09:22:17.491Z"
+    "totalStats": 480,
+    "grade": "R",
+    "pulledAt": "2026-12-13T01:24:24.390Z"
   },
   "pulls": [
+    {
+      "id": 758,
+      "name": "salazzle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/758.png",
+      "types": [
+        "poison",
+        "fire"
+      ],
+      "totalStats": 480,
+      "grade": "R",
+      "pulledAt": "2026-12-13T01:24:24.390Z"
+    },
     {
       "id": 641,
       "name": "tornadus-incarnate",
@@ -116,18 +129,6 @@
       "totalStats": 514,
       "grade": "SR",
       "pulledAt": "2026-12-07T23:45:33.340Z"
-    },
-    {
-      "id": 724,
-      "name": "decidueye",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/724.png",
-      "types": [
-        "grass",
-        "ghost"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-12-07T09:58:25.356Z"
     }
   ],
   "pokemon": {
@@ -3724,6 +3725,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-07T13:45:12.507Z",
       "lastPulledAt": "2026-10-07T13:45:12.507Z"
+    },
+    "758": {
+      "id": 758,
+      "name": "salazzle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/758.png",
+      "types": [
+        "poison",
+        "fire"
+      ],
+      "totalStats": 480,
+      "grade": "R",
+      "pulledAt": "2026-12-13T01:24:24.390Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-13T01:24:24.390Z",
+      "lastPulledAt": "2026-12-13T01:24:24.390Z"
     },
     "760": {
       "id": 760,

@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 387,
-  "updatedAt": "2026-12-13T14:54:12.962Z",
+  "totalPulls": 388,
+  "updatedAt": "2026-12-14T05:30:20.623Z",
   "lastPull": {
-    "id": 604,
-    "name": "eelektross",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/604.png",
+    "id": 12,
+    "name": "butterfree",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png",
     "types": [
-      "electric"
+      "bug",
+      "flying"
     ],
-    "totalStats": 515,
-    "grade": "SR",
-    "pulledAt": "2026-12-13T14:54:12.962Z"
+    "totalStats": 395,
+    "grade": "N",
+    "pulledAt": "2026-12-14T05:30:20.623Z"
   },
   "pulls": [
+    {
+      "id": 12,
+      "name": "butterfree",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "totalStats": 395,
+      "grade": "N",
+      "pulledAt": "2026-12-14T05:30:20.623Z"
+    },
     {
       "id": 604,
       "name": "eelektross",
@@ -116,18 +129,6 @@
       "totalStats": 300,
       "grade": "N",
       "pulledAt": "2026-12-08T20:55:35.980Z"
-    },
-    {
-      "id": 82,
-      "name": "magneton",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/82.png",
-      "types": [
-        "electric",
-        "steel"
-      ],
-      "totalStats": 465,
-      "grade": "R",
-      "pulledAt": "2026-12-08T08:41:11.007Z"
     }
   ],
   "pokemon": {
@@ -193,6 +194,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-27T19:15:38.451Z",
       "lastPulledAt": "2026-09-27T19:15:38.451Z"
+    },
+    "12": {
+      "id": 12,
+      "name": "butterfree",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "totalStats": 395,
+      "grade": "N",
+      "pulledAt": "2026-12-14T05:30:20.623Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-14T05:30:20.623Z",
+      "lastPulledAt": "2026-12-14T05:30:20.623Z"
     },
     "14": {
       "id": 14,

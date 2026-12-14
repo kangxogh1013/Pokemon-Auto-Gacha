@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 388,
-  "updatedAt": "2026-12-14T05:30:20.623Z",
+  "totalPulls": 389,
+  "updatedAt": "2026-12-14T23:18:07.781Z",
   "lastPull": {
-    "id": 12,
-    "name": "butterfree",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png",
+    "id": 619,
+    "name": "mienfoo",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/619.png",
     "types": [
-      "bug",
-      "flying"
+      "fighting"
     ],
-    "totalStats": 395,
+    "totalStats": 350,
     "grade": "N",
-    "pulledAt": "2026-12-14T05:30:20.623Z"
+    "pulledAt": "2026-12-14T23:18:07.781Z"
   },
   "pulls": [
+    {
+      "id": 619,
+      "name": "mienfoo",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/619.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 350,
+      "grade": "N",
+      "pulledAt": "2026-12-14T23:18:07.781Z"
+    },
     {
       "id": 12,
       "name": "butterfree",
@@ -118,17 +128,6 @@
       "totalStats": 476,
       "grade": "R",
       "pulledAt": "2026-12-09T05:29:48.051Z"
-    },
-    {
-      "id": 572,
-      "name": "minccino",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/572.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 300,
-      "grade": "N",
-      "pulledAt": "2026-12-08T20:55:35.980Z"
     }
   ],
   "pokemon": {
@@ -3017,10 +3016,10 @@
       "totalStats": 350,
       "grade": "N",
       "pulledAt": "2026-10-28T07:21:38.217Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-28T07:21:38.217Z",
-      "lastPulledAt": "2026-10-28T07:21:38.217Z"
+      "lastPulledAt": "2026-12-14T23:18:07.781Z"
     },
     "624": {
       "id": 624,

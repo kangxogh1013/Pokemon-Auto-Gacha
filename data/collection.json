@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 389,
-  "updatedAt": "2026-12-14T23:18:07.781Z",
+  "totalPulls": 390,
+  "updatedAt": "2026-12-15T16:53:25.641Z",
   "lastPull": {
-    "id": 619,
-    "name": "mienfoo",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/619.png",
+    "id": 237,
+    "name": "hitmontop",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/237.png",
     "types": [
       "fighting"
     ],
-    "totalStats": 350,
-    "grade": "N",
-    "pulledAt": "2026-12-14T23:18:07.781Z"
+    "totalStats": 455,
+    "grade": "R",
+    "pulledAt": "2026-12-15T16:53:25.641Z"
   },
   "pulls": [
+    {
+      "id": 237,
+      "name": "hitmontop",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/237.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 455,
+      "grade": "R",
+      "pulledAt": "2026-12-15T16:53:25.641Z"
+    },
     {
       "id": 619,
       "name": "mienfoo",
@@ -116,18 +127,6 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-12-09T19:21:57.852Z"
-    },
-    {
-      "id": 741,
-      "name": "oricorio-baile",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/741.png",
-      "types": [
-        "fire",
-        "flying"
-      ],
-      "totalStats": 476,
-      "grade": "R",
-      "pulledAt": "2026-12-09T05:29:48.051Z"
     }
   ],
   "pokemon": {
@@ -1337,6 +1336,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-16T00:13:01.354Z",
       "lastPulledAt": "2026-11-16T00:13:01.354Z"
+    },
+    "237": {
+      "id": 237,
+      "name": "hitmontop",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/237.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 455,
+      "grade": "R",
+      "pulledAt": "2026-12-15T16:53:25.641Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-15T16:53:25.641Z",
+      "lastPulledAt": "2026-12-15T16:53:25.641Z"
     },
     "240": {
       "id": 240,

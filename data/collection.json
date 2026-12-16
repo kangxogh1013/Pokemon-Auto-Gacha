@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 391,
-  "updatedAt": "2026-12-16T07:53:35.973Z",
+  "totalPulls": 392,
+  "updatedAt": "2026-12-16T18:42:51.019Z",
   "lastPull": {
-    "id": 72,
-    "name": "tentacool",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/72.png",
+    "id": 77,
+    "name": "ponyta",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/77.png",
     "types": [
-      "water",
-      "poison"
+      "fire"
     ],
-    "totalStats": 335,
-    "grade": "N",
-    "pulledAt": "2026-12-16T07:53:35.973Z"
+    "totalStats": 410,
+    "grade": "R",
+    "pulledAt": "2026-12-16T18:42:51.019Z"
   },
   "pulls": [
+    {
+      "id": 77,
+      "name": "ponyta",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/77.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-16T18:42:51.019Z"
+    },
     {
       "id": 72,
       "name": "tentacool",
@@ -116,18 +126,6 @@
       "totalStats": 245,
       "grade": "N",
       "pulledAt": "2026-12-11T01:56:08.157Z"
-    },
-    {
-      "id": 1001,
-      "name": "wo-chien",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1001.png",
-      "types": [
-        "dark",
-        "grass"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-12-10T08:27:59.885Z"
     }
   ],
   "pokemon": {
@@ -566,6 +564,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-20T21:50:28.080Z",
       "lastPulledAt": "2026-10-20T21:50:28.080Z"
+    },
+    "77": {
+      "id": 77,
+      "name": "ponyta",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/77.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-16T18:42:51.019Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-16T18:42:51.019Z",
+      "lastPulledAt": "2026-12-16T18:42:51.019Z"
     },
     "78": {
       "id": 78,

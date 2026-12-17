@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 394,
-  "updatedAt": "2026-12-17T06:39:38.249Z",
+  "totalPulls": 395,
+  "updatedAt": "2026-12-17T13:49:30.638Z",
   "lastPull": {
-    "id": 107,
-    "name": "hitmonchan",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/107.png",
+    "id": 473,
+    "name": "mamoswine",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/473.png",
     "types": [
-      "fighting"
+      "ice",
+      "ground"
     ],
-    "totalStats": 455,
-    "grade": "R",
-    "pulledAt": "2026-12-17T06:39:38.249Z"
+    "totalStats": 530,
+    "grade": "SR",
+    "pulledAt": "2026-12-17T13:49:30.638Z"
   },
   "pulls": [
+    {
+      "id": 473,
+      "name": "mamoswine",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/473.png",
+      "types": [
+        "ice",
+        "ground"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-17T13:49:30.638Z"
+    },
     {
       "id": 107,
       "name": "hitmonchan",
@@ -116,17 +129,6 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-12-13T01:24:24.390Z"
-    },
-    {
-      "id": 641,
-      "name": "tornadus-incarnate",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/641.png",
-      "types": [
-        "flying"
-      ],
-      "totalStats": 580,
-      "grade": "SR",
-      "pulledAt": "2026-12-12T09:22:17.491Z"
     }
   ],
   "pokemon": {
@@ -2420,6 +2422,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-25T12:20:54.856Z",
       "lastPulledAt": "2026-09-25T12:20:54.856Z"
+    },
+    "473": {
+      "id": 473,
+      "name": "mamoswine",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/473.png",
+      "types": [
+        "ice",
+        "ground"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-17T13:49:30.638Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T13:49:30.638Z",
+      "lastPulledAt": "2026-12-17T13:49:30.638Z"
     },
     "475": {
       "id": 475,

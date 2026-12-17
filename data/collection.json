@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 396,
-  "updatedAt": "2026-12-17T18:46:09.897Z",
+  "totalPulls": 397,
+  "updatedAt": "2026-12-17T22:35:41.934Z",
   "lastPull": {
-    "id": 547,
-    "name": "whimsicott",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/547.png",
+    "id": 247,
+    "name": "pupitar",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/247.png",
     "types": [
-      "grass",
-      "fairy"
+      "rock",
+      "ground"
     ],
-    "totalStats": 480,
+    "totalStats": 410,
     "grade": "R",
-    "pulledAt": "2026-12-17T18:46:09.897Z"
+    "pulledAt": "2026-12-17T22:35:41.934Z"
   },
   "pulls": [
+    {
+      "id": 247,
+      "name": "pupitar",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/247.png",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-17T22:35:41.934Z"
+    },
     {
       "id": 547,
       "name": "whimsicott",
@@ -118,17 +130,6 @@
       "totalStats": 395,
       "grade": "N",
       "pulledAt": "2026-12-14T05:30:20.623Z"
-    },
-    {
-      "id": 604,
-      "name": "eelektross",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/604.png",
-      "types": [
-        "electric"
-      ],
-      "totalStats": 515,
-      "grade": "SR",
-      "pulledAt": "2026-12-13T14:54:12.962Z"
     }
   ],
   "pokemon": {
@@ -1415,6 +1416,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-02T15:41:45.008Z",
       "lastPulledAt": "2026-10-02T15:41:45.008Z"
+    },
+    "247": {
+      "id": 247,
+      "name": "pupitar",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/247.png",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-17T22:35:41.934Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T22:35:41.934Z",
+      "lastPulledAt": "2026-12-17T22:35:41.934Z"
     },
     "248": {
       "id": 248,

@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 393,
-  "updatedAt": "2026-12-17T00:38:18.340Z",
+  "totalPulls": 394,
+  "updatedAt": "2026-12-17T06:39:38.249Z",
   "lastPull": {
-    "id": 662,
-    "name": "fletchinder",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/662.png",
+    "id": 107,
+    "name": "hitmonchan",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/107.png",
     "types": [
-      "fire",
-      "flying"
+      "fighting"
     ],
-    "totalStats": 382,
-    "grade": "N",
-    "pulledAt": "2026-12-17T00:38:18.340Z"
+    "totalStats": 455,
+    "grade": "R",
+    "pulledAt": "2026-12-17T06:39:38.249Z"
   },
   "pulls": [
+    {
+      "id": 107,
+      "name": "hitmonchan",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/107.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 455,
+      "grade": "R",
+      "pulledAt": "2026-12-17T06:39:38.249Z"
+    },
     {
       "id": 662,
       "name": "fletchinder",
@@ -117,17 +127,6 @@
       "totalStats": 580,
       "grade": "SR",
       "pulledAt": "2026-12-12T09:22:17.491Z"
-    },
-    {
-      "id": 191,
-      "name": "sunkern",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/191.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 180,
-      "grade": "N",
-      "pulledAt": "2026-12-11T17:57:07.930Z"
     }
   ],
   "pokemon": {
@@ -746,10 +745,10 @@
       "totalStats": 455,
       "grade": "R",
       "pulledAt": "2026-10-22T15:53:07.485Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-22T15:53:07.485Z",
-      "lastPulledAt": "2026-10-22T15:53:07.485Z"
+      "lastPulledAt": "2026-12-17T06:39:38.249Z"
     },
     "109": {
       "id": 109,

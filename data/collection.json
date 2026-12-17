@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 395,
-  "updatedAt": "2026-12-17T13:49:30.638Z",
+  "totalPulls": 396,
+  "updatedAt": "2026-12-17T18:46:09.897Z",
   "lastPull": {
-    "id": 473,
-    "name": "mamoswine",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/473.png",
+    "id": 547,
+    "name": "whimsicott",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/547.png",
     "types": [
-      "ice",
-      "ground"
+      "grass",
+      "fairy"
     ],
-    "totalStats": 530,
-    "grade": "SR",
-    "pulledAt": "2026-12-17T13:49:30.638Z"
+    "totalStats": 480,
+    "grade": "R",
+    "pulledAt": "2026-12-17T18:46:09.897Z"
   },
   "pulls": [
+    {
+      "id": 547,
+      "name": "whimsicott",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/547.png",
+      "types": [
+        "grass",
+        "fairy"
+      ],
+      "totalStats": 480,
+      "grade": "R",
+      "pulledAt": "2026-12-17T18:46:09.897Z"
+    },
     {
       "id": 473,
       "name": "mamoswine",
@@ -117,18 +129,6 @@
       "totalStats": 515,
       "grade": "SR",
       "pulledAt": "2026-12-13T14:54:12.962Z"
-    },
-    {
-      "id": 758,
-      "name": "salazzle",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/758.png",
-      "types": [
-        "poison",
-        "fire"
-      ],
-      "totalStats": 480,
-      "grade": "R",
-      "pulledAt": "2026-12-13T01:24:24.390Z"
     }
   ],
   "pokemon": {
@@ -2731,6 +2731,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-03T17:22:29.351Z",
       "lastPulledAt": "2026-11-03T17:22:29.351Z"
+    },
+    "547": {
+      "id": 547,
+      "name": "whimsicott",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/547.png",
+      "types": [
+        "grass",
+        "fairy"
+      ],
+      "totalStats": 480,
+      "grade": "R",
+      "pulledAt": "2026-12-17T18:46:09.897Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T18:46:09.897Z",
+      "lastPulledAt": "2026-12-17T18:46:09.897Z"
     },
     "551": {
       "id": 551,

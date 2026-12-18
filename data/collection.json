@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 399,
-  "updatedAt": "2026-12-18T07:23:01.180Z",
+  "totalPulls": 400,
+  "updatedAt": "2026-12-18T14:14:42.610Z",
   "lastPull": {
-    "id": 92,
-    "name": "gastly",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/92.png",
+    "id": 261,
+    "name": "poochyena",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/261.png",
     "types": [
-      "ghost",
-      "poison"
+      "dark"
     ],
-    "totalStats": 310,
+    "totalStats": 220,
     "grade": "N",
-    "pulledAt": "2026-12-18T07:23:01.180Z"
+    "pulledAt": "2026-12-18T14:14:42.610Z"
   },
   "pulls": [
+    {
+      "id": 261,
+      "name": "poochyena",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/261.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 220,
+      "grade": "N",
+      "pulledAt": "2026-12-18T14:14:42.610Z"
+    },
     {
       "id": 92,
       "name": "gastly",
@@ -120,17 +130,6 @@
       "totalStats": 335,
       "grade": "N",
       "pulledAt": "2026-12-16T07:53:35.973Z"
-    },
-    {
-      "id": 237,
-      "name": "hitmontop",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/237.png",
-      "types": [
-        "fighting"
-      ],
-      "totalStats": 455,
-      "grade": "R",
-      "pulledAt": "2026-12-15T16:53:25.641Z"
     }
   ],
   "pokemon": {
@@ -1542,6 +1541,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-11T11:03:31.053Z",
       "lastPulledAt": "2026-11-11T11:03:31.053Z"
+    },
+    "261": {
+      "id": 261,
+      "name": "poochyena",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/261.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 220,
+      "grade": "N",
+      "pulledAt": "2026-12-18T14:14:42.610Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-18T14:14:42.610Z",
+      "lastPulledAt": "2026-12-18T14:14:42.610Z"
     },
     "265": {
       "id": 265,

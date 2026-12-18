@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 401,
-  "updatedAt": "2026-12-18T19:01:36.161Z",
+  "totalPulls": 402,
+  "updatedAt": "2026-12-18T22:42:39.013Z",
   "lastPull": {
-    "id": 1024,
-    "name": "terapagos",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1024.png",
+    "id": 829,
+    "name": "gossifleur",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/829.png",
     "types": [
-      "normal"
+      "grass"
     ],
-    "totalStats": 450,
-    "grade": "R",
-    "pulledAt": "2026-12-18T19:01:36.161Z"
+    "totalStats": 250,
+    "grade": "N",
+    "pulledAt": "2026-12-18T22:42:39.013Z"
   },
   "pulls": [
+    {
+      "id": 829,
+      "name": "gossifleur",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/829.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 250,
+      "grade": "N",
+      "pulledAt": "2026-12-18T22:42:39.013Z"
+    },
     {
       "id": 1024,
       "name": "terapagos",
@@ -118,17 +129,6 @@
       "totalStats": 382,
       "grade": "N",
       "pulledAt": "2026-12-17T00:38:18.340Z"
-    },
-    {
-      "id": 77,
-      "name": "ponyta",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/77.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 410,
-      "grade": "R",
-      "pulledAt": "2026-12-16T18:42:51.019Z"
     }
   ],
   "pokemon": {
@@ -4210,6 +4210,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-10T13:34:37.209Z",
       "lastPulledAt": "2026-12-11T01:56:08.157Z"
+    },
+    "829": {
+      "id": 829,
+      "name": "gossifleur",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/829.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 250,
+      "grade": "N",
+      "pulledAt": "2026-12-18T22:42:39.013Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-18T22:42:39.013Z",
+      "lastPulledAt": "2026-12-18T22:42:39.013Z"
     },
     "832": {
       "id": 832,

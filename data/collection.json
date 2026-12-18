@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 398,
-  "updatedAt": "2026-12-18T01:46:38.016Z",
+  "totalPulls": 399,
+  "updatedAt": "2026-12-18T07:23:01.180Z",
   "lastPull": {
-    "id": 95,
-    "name": "onix",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png",
+    "id": 92,
+    "name": "gastly",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/92.png",
     "types": [
-      "rock",
-      "ground"
+      "ghost",
+      "poison"
     ],
-    "totalStats": 385,
+    "totalStats": 310,
     "grade": "N",
-    "pulledAt": "2026-12-18T01:46:38.016Z"
+    "pulledAt": "2026-12-18T07:23:01.180Z"
   },
   "pulls": [
+    {
+      "id": 92,
+      "name": "gastly",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/92.png",
+      "types": [
+        "ghost",
+        "poison"
+      ],
+      "totalStats": 310,
+      "grade": "N",
+      "pulledAt": "2026-12-18T07:23:01.180Z"
+    },
     {
       "id": 95,
       "name": "onix",
@@ -119,17 +131,6 @@
       "totalStats": 455,
       "grade": "R",
       "pulledAt": "2026-12-15T16:53:25.641Z"
-    },
-    {
-      "id": 619,
-      "name": "mienfoo",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/619.png",
-      "types": [
-        "fighting"
-      ],
-      "totalStats": 350,
-      "grade": "N",
-      "pulledAt": "2026-12-14T23:18:07.781Z"
     }
   ],
   "pokemon": {
@@ -657,10 +658,10 @@
       "totalStats": 310,
       "grade": "N",
       "pulledAt": "2026-11-13T02:54:48.673Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-13T02:54:48.673Z",
-      "lastPulledAt": "2026-11-13T02:54:48.673Z"
+      "lastPulledAt": "2026-12-18T07:23:01.180Z"
     },
     "95": {
       "id": 95,

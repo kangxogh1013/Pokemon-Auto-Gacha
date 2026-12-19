@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 404,
-  "updatedAt": "2026-12-19T07:03:00.701Z",
+  "totalPulls": 405,
+  "updatedAt": "2026-12-19T13:10:23.244Z",
   "lastPull": {
-    "id": 796,
-    "name": "xurkitree",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/796.png",
+    "id": 436,
+    "name": "bronzor",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/436.png",
     "types": [
-      "electric"
+      "steel",
+      "psychic"
     ],
-    "totalStats": 570,
-    "grade": "SR",
-    "pulledAt": "2026-12-19T07:03:00.701Z"
+    "totalStats": 300,
+    "grade": "N",
+    "pulledAt": "2026-12-19T13:10:23.244Z"
   },
   "pulls": [
+    {
+      "id": 436,
+      "name": "bronzor",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/436.png",
+      "types": [
+        "steel",
+        "psychic"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-19T13:10:23.244Z"
+    },
     {
       "id": 796,
       "name": "xurkitree",
@@ -116,18 +129,6 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-12-17T18:46:09.897Z"
-    },
-    {
-      "id": 473,
-      "name": "mamoswine",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/473.png",
-      "types": [
-        "ice",
-        "ground"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-12-17T13:49:30.638Z"
     }
   ],
   "pokemon": {
@@ -2308,10 +2309,10 @@
       "totalStats": 300,
       "grade": "N",
       "pulledAt": "2026-12-01T11:40:31.934Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-01T11:40:31.934Z",
-      "lastPulledAt": "2026-12-01T11:40:31.934Z"
+      "lastPulledAt": "2026-12-19T13:10:23.244Z"
     },
     "443": {
       "id": 443,

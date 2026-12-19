@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 405,
-  "updatedAt": "2026-12-19T13:10:23.244Z",
+  "totalPulls": 406,
+  "updatedAt": "2026-12-19T17:40:09.300Z",
   "lastPull": {
-    "id": 436,
-    "name": "bronzor",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/436.png",
+    "id": 711,
+    "name": "gourgeist-average",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/711.png",
     "types": [
-      "steel",
-      "psychic"
+      "ghost",
+      "grass"
     ],
-    "totalStats": 300,
-    "grade": "N",
-    "pulledAt": "2026-12-19T13:10:23.244Z"
+    "totalStats": 494,
+    "grade": "R",
+    "pulledAt": "2026-12-19T17:40:09.300Z"
   },
   "pulls": [
+    {
+      "id": 711,
+      "name": "gourgeist-average",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/711.png",
+      "types": [
+        "ghost",
+        "grass"
+      ],
+      "totalStats": 494,
+      "grade": "R",
+      "pulledAt": "2026-12-19T17:40:09.300Z"
+    },
     {
       "id": 436,
       "name": "bronzor",
@@ -117,18 +129,6 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-12-17T22:35:41.934Z"
-    },
-    {
-      "id": 547,
-      "name": "whimsicott",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/547.png",
-      "types": [
-        "grass",
-        "fairy"
-      ],
-      "totalStats": 480,
-      "grade": "R",
-      "pulledAt": "2026-12-17T18:46:09.897Z"
     }
   ],
   "pokemon": {
@@ -3644,6 +3644,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-25T20:42:23.256Z",
       "lastPulledAt": "2026-09-25T20:42:23.256Z"
+    },
+    "711": {
+      "id": 711,
+      "name": "gourgeist-average",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/711.png",
+      "types": [
+        "ghost",
+        "grass"
+      ],
+      "totalStats": 494,
+      "grade": "R",
+      "pulledAt": "2026-12-19T17:40:09.300Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-19T17:40:09.300Z",
+      "lastPulledAt": "2026-12-19T17:40:09.300Z"
     },
     "713": {
       "id": 713,

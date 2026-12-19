@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 406,
-  "updatedAt": "2026-12-19T17:40:09.300Z",
+  "totalPulls": 407,
+  "updatedAt": "2026-12-19T20:34:07.975Z",
   "lastPull": {
-    "id": 711,
-    "name": "gourgeist-average",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/711.png",
+    "id": 150,
+    "name": "mewtwo",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png",
     "types": [
-      "ghost",
-      "grass"
+      "psychic"
     ],
-    "totalStats": 494,
-    "grade": "R",
-    "pulledAt": "2026-12-19T17:40:09.300Z"
+    "totalStats": 680,
+    "grade": "SSR",
+    "pulledAt": "2026-12-19T20:34:07.975Z"
   },
   "pulls": [
+    {
+      "id": 150,
+      "name": "mewtwo",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 680,
+      "grade": "SSR",
+      "pulledAt": "2026-12-19T20:34:07.975Z"
+    },
     {
       "id": 711,
       "name": "gourgeist-average",
@@ -117,18 +127,6 @@
       "totalStats": 385,
       "grade": "N",
       "pulledAt": "2026-12-18T01:46:38.016Z"
-    },
-    {
-      "id": 247,
-      "name": "pupitar",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/247.png",
-      "types": [
-        "rock",
-        "ground"
-      ],
-      "totalStats": 410,
-      "grade": "R",
-      "pulledAt": "2026-12-17T22:35:41.934Z"
     }
   ],
   "pokemon": {
@@ -962,10 +960,10 @@
       "totalStats": 680,
       "grade": "SSR",
       "pulledAt": "2026-11-01T19:36:45.700Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-01T19:36:45.700Z",
-      "lastPulledAt": "2026-11-01T19:36:45.700Z"
+      "lastPulledAt": "2026-12-19T20:34:07.975Z"
     },
     "152": {
       "id": 152,

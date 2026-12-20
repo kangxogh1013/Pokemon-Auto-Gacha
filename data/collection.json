@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 408,
-  "updatedAt": "2026-12-19T23:30:16.831Z",
+  "totalPulls": 409,
+  "updatedAt": "2026-12-20T02:19:19.361Z",
   "lastPull": {
-    "id": 607,
-    "name": "litwick",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/607.png",
+    "id": 904,
+    "name": "overqwil",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/904.png",
     "types": [
-      "ghost",
-      "fire"
+      "dark",
+      "poison"
     ],
-    "totalStats": 275,
-    "grade": "N",
-    "pulledAt": "2026-12-19T23:30:16.831Z"
+    "totalStats": 510,
+    "grade": "SR",
+    "pulledAt": "2026-12-20T02:19:19.361Z"
   },
   "pulls": [
+    {
+      "id": 904,
+      "name": "overqwil",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/904.png",
+      "types": [
+        "dark",
+        "poison"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-20T02:19:19.361Z"
+    },
     {
       "id": 607,
       "name": "litwick",
@@ -116,18 +128,6 @@
       "totalStats": 220,
       "grade": "N",
       "pulledAt": "2026-12-18T14:14:42.610Z"
-    },
-    {
-      "id": 92,
-      "name": "gastly",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/92.png",
-      "types": [
-        "ghost",
-        "poison"
-      ],
-      "totalStats": 310,
-      "grade": "N",
-      "pulledAt": "2026-12-18T07:23:01.180Z"
     }
   ],
   "pokemon": {
@@ -4673,6 +4673,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-27T15:33:52.566Z",
       "lastPulledAt": "2026-09-27T15:33:52.566Z"
+    },
+    "904": {
+      "id": 904,
+      "name": "overqwil",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/904.png",
+      "types": [
+        "dark",
+        "poison"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-20T02:19:19.361Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T02:19:19.361Z",
+      "lastPulledAt": "2026-12-20T02:19:19.361Z"
     },
     "906": {
       "id": 906,

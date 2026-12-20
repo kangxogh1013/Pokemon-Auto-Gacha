@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 412,
-  "updatedAt": "2026-12-20T18:56:07.629Z",
+  "totalPulls": 413,
+  "updatedAt": "2026-12-20T22:14:41.505Z",
   "lastPull": {
-    "id": 779,
-    "name": "bruxish",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/779.png",
+    "id": 717,
+    "name": "yveltal",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/717.png",
     "types": [
-      "water",
-      "psychic"
+      "dark",
+      "flying"
     ],
-    "totalStats": 475,
-    "grade": "R",
-    "pulledAt": "2026-12-20T18:56:07.629Z"
+    "totalStats": 680,
+    "grade": "SSR",
+    "pulledAt": "2026-12-20T22:14:41.505Z"
   },
   "pulls": [
+    {
+      "id": 717,
+      "name": "yveltal",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/717.png",
+      "types": [
+        "dark",
+        "flying"
+      ],
+      "totalStats": 680,
+      "grade": "SSR",
+      "pulledAt": "2026-12-20T22:14:41.505Z"
+    },
     {
       "id": 779,
       "name": "bruxish",
@@ -118,17 +130,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-12-19T07:03:00.701Z"
-    },
-    {
-      "id": 9,
-      "name": "blastoise",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-12-19T01:43:53.649Z"
     }
   ],
   "pokemon": {
@@ -3722,6 +3723,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-24T01:22:30.139Z",
       "lastPulledAt": "2026-10-24T01:22:30.139Z"
+    },
+    "717": {
+      "id": 717,
+      "name": "yveltal",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/717.png",
+      "types": [
+        "dark",
+        "flying"
+      ],
+      "totalStats": 680,
+      "grade": "SSR",
+      "pulledAt": "2026-12-20T22:14:41.505Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T22:14:41.505Z",
+      "lastPulledAt": "2026-12-20T22:14:41.505Z"
     },
     "721": {
       "id": 721,

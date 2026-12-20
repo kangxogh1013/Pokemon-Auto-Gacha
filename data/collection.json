@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 410,
-  "updatedAt": "2026-12-20T08:30:19.548Z",
+  "totalPulls": 411,
+  "updatedAt": "2026-12-20T14:47:34.727Z",
   "lastPull": {
-    "id": 573,
-    "name": "cinccino",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/573.png",
+    "id": 110,
+    "name": "weezing",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/110.png",
     "types": [
-      "normal"
+      "poison"
     ],
-    "totalStats": 470,
+    "totalStats": 490,
     "grade": "R",
-    "pulledAt": "2026-12-20T08:30:19.548Z"
+    "pulledAt": "2026-12-20T14:47:34.727Z"
   },
   "pulls": [
+    {
+      "id": 110,
+      "name": "weezing",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/110.png",
+      "types": [
+        "poison"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-20T14:47:34.727Z"
+    },
     {
       "id": 573,
       "name": "cinccino",
@@ -116,17 +127,6 @@
       "totalStats": 250,
       "grade": "N",
       "pulledAt": "2026-12-18T22:42:39.013Z"
-    },
-    {
-      "id": 1024,
-      "name": "terapagos",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1024.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 450,
-      "grade": "R",
-      "pulledAt": "2026-12-18T19:01:36.161Z"
     }
   ],
   "pokemon": {
@@ -779,6 +779,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-14T10:54:20.985Z",
       "lastPulledAt": "2026-11-14T10:54:20.985Z"
+    },
+    "110": {
+      "id": 110,
+      "name": "weezing",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/110.png",
+      "types": [
+        "poison"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-20T14:47:34.727Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T14:47:34.727Z",
+      "lastPulledAt": "2026-12-20T14:47:34.727Z"
     },
     "112": {
       "id": 112,

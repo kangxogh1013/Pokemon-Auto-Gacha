@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 409,
-  "updatedAt": "2026-12-20T02:19:19.361Z",
+  "totalPulls": 410,
+  "updatedAt": "2026-12-20T08:30:19.548Z",
   "lastPull": {
-    "id": 904,
-    "name": "overqwil",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/904.png",
+    "id": 573,
+    "name": "cinccino",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/573.png",
     "types": [
-      "dark",
-      "poison"
+      "normal"
     ],
-    "totalStats": 510,
-    "grade": "SR",
-    "pulledAt": "2026-12-20T02:19:19.361Z"
+    "totalStats": 470,
+    "grade": "R",
+    "pulledAt": "2026-12-20T08:30:19.548Z"
   },
   "pulls": [
+    {
+      "id": 573,
+      "name": "cinccino",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/573.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 470,
+      "grade": "R",
+      "pulledAt": "2026-12-20T08:30:19.548Z"
+    },
     {
       "id": 904,
       "name": "overqwil",
@@ -117,17 +127,6 @@
       "totalStats": 450,
       "grade": "R",
       "pulledAt": "2026-12-18T19:01:36.161Z"
-    },
-    {
-      "id": 261,
-      "name": "poochyena",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/261.png",
-      "types": [
-        "dark"
-      ],
-      "totalStats": 220,
-      "grade": "N",
-      "pulledAt": "2026-12-18T14:14:42.610Z"
     }
   ],
   "pokemon": {
@@ -2911,10 +2910,10 @@
       "totalStats": 470,
       "grade": "R",
       "pulledAt": "2026-11-16T16:30:15.305Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-16T16:30:15.305Z",
-      "lastPulledAt": "2026-11-16T16:30:15.305Z"
+      "lastPulledAt": "2026-12-20T08:30:19.548Z"
     },
     "574": {
       "id": 574,

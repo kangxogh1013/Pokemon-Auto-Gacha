@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 416,
-  "updatedAt": "2026-12-21T17:14:43.935Z",
+  "totalPulls": 417,
+  "updatedAt": "2026-12-21T23:40:27.009Z",
   "lastPull": {
-    "id": 246,
-    "name": "larvitar",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/246.png",
+    "id": 338,
+    "name": "solrock",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/338.png",
     "types": [
       "rock",
-      "ground"
+      "psychic"
     ],
-    "totalStats": 300,
-    "grade": "N",
-    "pulledAt": "2026-12-21T17:14:43.935Z"
+    "totalStats": 460,
+    "grade": "R",
+    "pulledAt": "2026-12-21T23:40:27.009Z"
   },
   "pulls": [
+    {
+      "id": 338,
+      "name": "solrock",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/338.png",
+      "types": [
+        "rock",
+        "psychic"
+      ],
+      "totalStats": 460,
+      "grade": "R",
+      "pulledAt": "2026-12-21T23:40:27.009Z"
+    },
     {
       "id": 246,
       "name": "larvitar",
@@ -120,17 +132,6 @@
       "totalStats": 275,
       "grade": "N",
       "pulledAt": "2026-12-19T23:30:16.831Z"
-    },
-    {
-      "id": 150,
-      "name": "mewtwo",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 680,
-      "grade": "SSR",
-      "pulledAt": "2026-12-19T20:34:07.975Z"
     }
   ],
   "pokemon": {
@@ -1914,6 +1915,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-11T13:16:23.073Z",
       "lastPulledAt": "2026-10-11T13:16:23.073Z"
+    },
+    "338": {
+      "id": 338,
+      "name": "solrock",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/338.png",
+      "types": [
+        "rock",
+        "psychic"
+      ],
+      "totalStats": 460,
+      "grade": "R",
+      "pulledAt": "2026-12-21T23:40:27.009Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-21T23:40:27.009Z",
+      "lastPulledAt": "2026-12-21T23:40:27.009Z"
     },
     "341": {
       "id": 341,

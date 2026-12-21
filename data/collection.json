@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 415,
-  "updatedAt": "2026-12-21T07:39:29.275Z",
+  "totalPulls": 416,
+  "updatedAt": "2026-12-21T17:14:43.935Z",
   "lastPull": {
-    "id": 164,
-    "name": "noctowl",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/164.png",
+    "id": 246,
+    "name": "larvitar",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/246.png",
     "types": [
-      "normal",
-      "flying"
+      "rock",
+      "ground"
     ],
-    "totalStats": 452,
-    "grade": "R",
-    "pulledAt": "2026-12-21T07:39:29.275Z"
+    "totalStats": 300,
+    "grade": "N",
+    "pulledAt": "2026-12-21T17:14:43.935Z"
   },
   "pulls": [
+    {
+      "id": 246,
+      "name": "larvitar",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/246.png",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-21T17:14:43.935Z"
+    },
     {
       "id": 164,
       "name": "noctowl",
@@ -119,18 +131,6 @@
       "totalStats": 680,
       "grade": "SSR",
       "pulledAt": "2026-12-19T20:34:07.975Z"
-    },
-    {
-      "id": 711,
-      "name": "gourgeist-average",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/711.png",
-      "types": [
-        "ghost",
-        "grass"
-      ],
-      "totalStats": 494,
-      "grade": "R",
-      "pulledAt": "2026-12-19T17:40:09.300Z"
     }
   ],
   "pokemon": {
@@ -1459,10 +1459,10 @@
       "totalStats": 300,
       "grade": "N",
       "pulledAt": "2026-10-02T15:41:45.008Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-02T15:41:45.008Z",
-      "lastPulledAt": "2026-10-02T15:41:45.008Z"
+      "lastPulledAt": "2026-12-21T17:14:43.935Z"
     },
     "247": {
       "id": 247,

@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 418,
-  "updatedAt": "2026-12-22T04:18:38.438Z",
+  "totalPulls": 419,
+  "updatedAt": "2026-12-22T11:53:05.059Z",
   "lastPull": {
-    "id": 998,
-    "name": "baxcalibur",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/998.png",
+    "id": 576,
+    "name": "gothitelle",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/576.png",
     "types": [
-      "dragon",
-      "ice"
+      "psychic"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-22T04:18:38.438Z"
+    "totalStats": 490,
+    "grade": "R",
+    "pulledAt": "2026-12-22T11:53:05.059Z"
   },
   "pulls": [
+    {
+      "id": 576,
+      "name": "gothitelle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/576.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-22T11:53:05.059Z"
+    },
     {
       "id": 998,
       "name": "baxcalibur",
@@ -120,18 +130,6 @@
       "totalStats": 470,
       "grade": "R",
       "pulledAt": "2026-12-20T08:30:19.548Z"
-    },
-    {
-      "id": 904,
-      "name": "overqwil",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/904.png",
-      "types": [
-        "dark",
-        "poison"
-      ],
-      "totalStats": 510,
-      "grade": "SR",
-      "pulledAt": "2026-12-20T02:19:19.361Z"
     }
   ],
   "pokemon": {
@@ -2981,6 +2979,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-17T18:47:57.969Z",
       "lastPulledAt": "2026-10-17T18:47:57.969Z"
+    },
+    "576": {
+      "id": 576,
+      "name": "gothitelle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/576.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-22T11:53:05.059Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-22T11:53:05.059Z",
+      "lastPulledAt": "2026-12-22T11:53:05.059Z"
     },
     "579": {
       "id": 579,

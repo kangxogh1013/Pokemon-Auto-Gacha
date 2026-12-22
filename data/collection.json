@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 419,
-  "updatedAt": "2026-12-22T11:53:05.059Z",
+  "totalPulls": 420,
+  "updatedAt": "2026-12-22T18:51:50.008Z",
   "lastPull": {
-    "id": 576,
-    "name": "gothitelle",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/576.png",
+    "id": 262,
+    "name": "mightyena",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/262.png",
     "types": [
-      "psychic"
+      "dark"
     ],
-    "totalStats": 490,
+    "totalStats": 420,
     "grade": "R",
-    "pulledAt": "2026-12-22T11:53:05.059Z"
+    "pulledAt": "2026-12-22T18:51:50.008Z"
   },
   "pulls": [
+    {
+      "id": 262,
+      "name": "mightyena",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/262.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-22T18:51:50.008Z"
+    },
     {
       "id": 576,
       "name": "gothitelle",
@@ -119,17 +130,6 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-12-20T14:47:34.727Z"
-    },
-    {
-      "id": 573,
-      "name": "cinccino",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/573.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 470,
-      "grade": "R",
-      "pulledAt": "2026-12-20T08:30:19.548Z"
     }
   ],
   "pokemon": {
@@ -1602,6 +1602,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-18T14:14:42.610Z",
       "lastPulledAt": "2026-12-18T14:14:42.610Z"
+    },
+    "262": {
+      "id": 262,
+      "name": "mightyena",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/262.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-22T18:51:50.008Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-22T18:51:50.008Z",
+      "lastPulledAt": "2026-12-22T18:51:50.008Z"
     },
     "265": {
       "id": 265,

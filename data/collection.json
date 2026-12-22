@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 417,
-  "updatedAt": "2026-12-21T23:40:27.009Z",
+  "totalPulls": 418,
+  "updatedAt": "2026-12-22T04:18:38.438Z",
   "lastPull": {
-    "id": 338,
-    "name": "solrock",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/338.png",
+    "id": 998,
+    "name": "baxcalibur",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/998.png",
     "types": [
-      "rock",
-      "psychic"
+      "dragon",
+      "ice"
     ],
-    "totalStats": 460,
-    "grade": "R",
-    "pulledAt": "2026-12-21T23:40:27.009Z"
+    "totalStats": 600,
+    "grade": "SSR",
+    "pulledAt": "2026-12-22T04:18:38.438Z"
   },
   "pulls": [
+    {
+      "id": 998,
+      "name": "baxcalibur",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/998.png",
+      "types": [
+        "dragon",
+        "ice"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-22T04:18:38.438Z"
+    },
     {
       "id": 338,
       "name": "solrock",
@@ -120,18 +132,6 @@
       "totalStats": 510,
       "grade": "SR",
       "pulledAt": "2026-12-20T02:19:19.361Z"
-    },
-    {
-      "id": 607,
-      "name": "litwick",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/607.png",
-      "types": [
-        "ghost",
-        "fire"
-      ],
-      "totalStats": 275,
-      "grade": "N",
-      "pulledAt": "2026-12-19T23:30:16.831Z"
     }
   ],
   "pokemon": {
@@ -5250,10 +5250,10 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-10-16T17:51:56.977Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-16T17:51:56.977Z",
-      "lastPulledAt": "2026-10-16T17:51:56.977Z"
+      "lastPulledAt": "2026-12-22T04:18:38.438Z"
     },
     "1001": {
       "id": 1001,

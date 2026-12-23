@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 423,
-  "updatedAt": "2026-12-23T10:58:13.331Z",
+  "totalPulls": 424,
+  "updatedAt": "2026-12-23T17:50:59.432Z",
   "lastPull": {
-    "id": 652,
-    "name": "chesnaught",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/652.png",
+    "id": 82,
+    "name": "magneton",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/82.png",
     "types": [
-      "grass",
-      "fighting"
+      "electric",
+      "steel"
     ],
-    "totalStats": 530,
-    "grade": "SR",
-    "pulledAt": "2026-12-23T10:58:13.331Z"
+    "totalStats": 465,
+    "grade": "R",
+    "pulledAt": "2026-12-23T17:50:59.432Z"
   },
   "pulls": [
+    {
+      "id": 82,
+      "name": "magneton",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/82.png",
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "totalStats": 465,
+      "grade": "R",
+      "pulledAt": "2026-12-23T17:50:59.432Z"
+    },
     {
       "id": 652,
       "name": "chesnaught",
@@ -120,18 +132,6 @@
       "totalStats": 452,
       "grade": "R",
       "pulledAt": "2026-12-21T07:39:29.275Z"
-    },
-    {
-      "id": 1014,
-      "name": "okidogi",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1014.png",
-      "types": [
-        "poison",
-        "fighting"
-      ],
-      "totalStats": 555,
-      "grade": "SR",
-      "pulledAt": "2026-12-21T01:22:22.011Z"
     }
   ],
   "pokemon": {
@@ -627,10 +627,10 @@
       "totalStats": 465,
       "grade": "R",
       "pulledAt": "2026-12-08T08:41:11.007Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-08T08:41:11.007Z",
-      "lastPulledAt": "2026-12-08T08:41:11.007Z"
+      "lastPulledAt": "2026-12-23T17:50:59.432Z"
     },
     "84": {
       "id": 84,

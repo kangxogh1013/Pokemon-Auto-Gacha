@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 421,
-  "updatedAt": "2026-12-22T23:39:23.339Z",
+  "totalPulls": 422,
+  "updatedAt": "2026-12-23T03:40:12.774Z",
   "lastPull": {
-    "id": 340,
-    "name": "whiscash",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/340.png",
+    "id": 475,
+    "name": "gallade",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/475.png",
     "types": [
-      "water",
-      "ground"
+      "psychic",
+      "fighting"
     ],
-    "totalStats": 468,
-    "grade": "R",
-    "pulledAt": "2026-12-22T23:39:23.339Z"
+    "totalStats": 518,
+    "grade": "SR",
+    "pulledAt": "2026-12-23T03:40:12.774Z"
   },
   "pulls": [
+    {
+      "id": 475,
+      "name": "gallade",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/475.png",
+      "types": [
+        "psychic",
+        "fighting"
+      ],
+      "totalStats": 518,
+      "grade": "SR",
+      "pulledAt": "2026-12-23T03:40:12.774Z"
+    },
     {
       "id": 340,
       "name": "whiscash",
@@ -120,18 +132,6 @@
       "totalStats": 680,
       "grade": "SSR",
       "pulledAt": "2026-12-20T22:14:41.505Z"
-    },
-    {
-      "id": 779,
-      "name": "bruxish",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/779.png",
-      "types": [
-        "water",
-        "psychic"
-      ],
-      "totalStats": 475,
-      "grade": "R",
-      "pulledAt": "2026-12-20T18:56:07.629Z"
     }
   ],
   "pokemon": {
@@ -2577,10 +2577,10 @@
       "totalStats": 518,
       "grade": "SR",
       "pulledAt": "2026-11-01T01:27:30.631Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-01T01:27:30.631Z",
-      "lastPulledAt": "2026-11-01T01:27:30.631Z"
+      "lastPulledAt": "2026-12-23T03:40:12.774Z"
     },
     "483": {
       "id": 483,

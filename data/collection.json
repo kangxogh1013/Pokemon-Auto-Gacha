@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 422,
-  "updatedAt": "2026-12-23T03:40:12.774Z",
+  "totalPulls": 423,
+  "updatedAt": "2026-12-23T10:58:13.331Z",
   "lastPull": {
-    "id": 475,
-    "name": "gallade",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/475.png",
+    "id": 652,
+    "name": "chesnaught",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/652.png",
     "types": [
-      "psychic",
+      "grass",
       "fighting"
     ],
-    "totalStats": 518,
+    "totalStats": 530,
     "grade": "SR",
-    "pulledAt": "2026-12-23T03:40:12.774Z"
+    "pulledAt": "2026-12-23T10:58:13.331Z"
   },
   "pulls": [
+    {
+      "id": 652,
+      "name": "chesnaught",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/652.png",
+      "types": [
+        "grass",
+        "fighting"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-23T10:58:13.331Z"
+    },
     {
       "id": 475,
       "name": "gallade",
@@ -120,18 +132,6 @@
       "totalStats": 555,
       "grade": "SR",
       "pulledAt": "2026-12-21T01:22:22.011Z"
-    },
-    {
-      "id": 717,
-      "name": "yveltal",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/717.png",
-      "types": [
-        "dark",
-        "flying"
-      ],
-      "totalStats": 680,
-      "grade": "SSR",
-      "pulledAt": "2026-12-20T22:14:41.505Z"
     }
   ],
   "pokemon": {
@@ -3458,10 +3458,10 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-09-25T06:43:25.948Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-25T06:43:25.948Z",
-      "lastPulledAt": "2026-10-24T22:08:18.205Z"
+      "lastPulledAt": "2026-12-23T10:58:13.331Z"
     },
     "656": {
       "id": 656,

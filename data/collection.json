@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 426,
-  "updatedAt": "2026-12-24T02:54:10.848Z",
+  "totalPulls": 427,
+  "updatedAt": "2026-12-24T09:57:42.317Z",
   "lastPull": {
-    "id": 899,
-    "name": "wyrdeer",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/899.png",
+    "id": 704,
+    "name": "goomy",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/704.png",
     "types": [
-      "normal",
-      "psychic"
+      "dragon"
     ],
-    "totalStats": 525,
-    "grade": "SR",
-    "pulledAt": "2026-12-24T02:54:10.848Z"
+    "totalStats": 300,
+    "grade": "N",
+    "pulledAt": "2026-12-24T09:57:42.317Z"
   },
   "pulls": [
+    {
+      "id": 704,
+      "name": "goomy",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/704.png",
+      "types": [
+        "dragon"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-24T09:57:42.317Z"
+    },
     {
       "id": 899,
       "name": "wyrdeer",
@@ -120,18 +130,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-12-22T04:18:38.438Z"
-    },
-    {
-      "id": 338,
-      "name": "solrock",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/338.png",
-      "types": [
-        "rock",
-        "psychic"
-      ],
-      "totalStats": 460,
-      "grade": "R",
-      "pulledAt": "2026-12-21T23:40:27.009Z"
     }
   ],
   "pokemon": {
@@ -3736,10 +3734,10 @@
       "totalStats": 300,
       "grade": "N",
       "pulledAt": "2026-11-07T18:09:18.032Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-07T18:09:18.032Z",
-      "lastPulledAt": "2026-11-07T18:09:18.032Z"
+      "lastPulledAt": "2026-12-24T09:57:42.317Z"
     },
     "710": {
       "id": 710,

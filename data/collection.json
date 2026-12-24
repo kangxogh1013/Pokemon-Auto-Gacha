@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 428,
-  "updatedAt": "2026-12-24T17:10:24.015Z",
+  "totalPulls": 429,
+  "updatedAt": "2026-12-24T22:00:13.679Z",
   "lastPull": {
-    "id": 937,
-    "name": "ceruledge",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/937.png",
+    "id": 168,
+    "name": "ariados",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/168.png",
     "types": [
-      "fire",
-      "ghost"
+      "bug",
+      "poison"
     ],
-    "totalStats": 525,
-    "grade": "SR",
-    "pulledAt": "2026-12-24T17:10:24.015Z"
+    "totalStats": 400,
+    "grade": "R",
+    "pulledAt": "2026-12-24T22:00:13.679Z"
   },
   "pulls": [
+    {
+      "id": 168,
+      "name": "ariados",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/168.png",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "totalStats": 400,
+      "grade": "R",
+      "pulledAt": "2026-12-24T22:00:13.679Z"
+    },
     {
       "id": 937,
       "name": "ceruledge",
@@ -120,17 +132,6 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-12-22T18:51:50.008Z"
-    },
-    {
-      "id": 576,
-      "name": "gothitelle",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/576.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 490,
-      "grade": "R",
-      "pulledAt": "2026-12-22T11:53:05.059Z"
     }
   ],
   "pokemon": {
@@ -1076,6 +1077,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-04T09:26:39.171Z",
       "lastPulledAt": "2026-10-04T09:26:39.171Z"
+    },
+    "168": {
+      "id": 168,
+      "name": "ariados",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/168.png",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "totalStats": 400,
+      "grade": "R",
+      "pulledAt": "2026-12-24T22:00:13.679Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-24T22:00:13.679Z",
+      "lastPulledAt": "2026-12-24T22:00:13.679Z"
     },
     "169": {
       "id": 169,

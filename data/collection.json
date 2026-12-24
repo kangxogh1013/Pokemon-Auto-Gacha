@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 427,
-  "updatedAt": "2026-12-24T09:57:42.317Z",
+  "totalPulls": 428,
+  "updatedAt": "2026-12-24T17:10:24.015Z",
   "lastPull": {
-    "id": 704,
-    "name": "goomy",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/704.png",
+    "id": 937,
+    "name": "ceruledge",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/937.png",
     "types": [
-      "dragon"
+      "fire",
+      "ghost"
     ],
-    "totalStats": 300,
-    "grade": "N",
-    "pulledAt": "2026-12-24T09:57:42.317Z"
+    "totalStats": 525,
+    "grade": "SR",
+    "pulledAt": "2026-12-24T17:10:24.015Z"
   },
   "pulls": [
+    {
+      "id": 937,
+      "name": "ceruledge",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/937.png",
+      "types": [
+        "fire",
+        "ghost"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-24T17:10:24.015Z"
+    },
     {
       "id": 704,
       "name": "goomy",
@@ -118,18 +131,6 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-12-22T11:53:05.059Z"
-    },
-    {
-      "id": 998,
-      "name": "baxcalibur",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/998.png",
-      "types": [
-        "dragon",
-        "ice"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-22T04:18:38.438Z"
     }
   ],
   "pokemon": {
@@ -4985,6 +4986,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-28T01:31:30.668Z",
       "lastPulledAt": "2026-10-28T01:31:30.668Z"
+    },
+    "937": {
+      "id": 937,
+      "name": "ceruledge",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/937.png",
+      "types": [
+        "fire",
+        "ghost"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-24T17:10:24.015Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-24T17:10:24.015Z",
+      "lastPulledAt": "2026-12-24T17:10:24.015Z"
     },
     "939": {
       "id": 939,

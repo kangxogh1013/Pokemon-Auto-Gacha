@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 430,
-  "updatedAt": "2026-12-25T02:27:15.224Z",
+  "totalPulls": 431,
+  "updatedAt": "2026-12-25T09:25:25.998Z",
   "lastPull": {
-    "id": 928,
-    "name": "smoliv",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/928.png",
+    "id": 801,
+    "name": "magearna",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/801.png",
     "types": [
-      "grass",
-      "normal"
+      "steel",
+      "fairy"
     ],
-    "totalStats": 260,
-    "grade": "N",
-    "pulledAt": "2026-12-25T02:27:15.224Z"
+    "totalStats": 600,
+    "grade": "SSR",
+    "pulledAt": "2026-12-25T09:25:25.998Z"
   },
   "pulls": [
+    {
+      "id": 801,
+      "name": "magearna",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/801.png",
+      "types": [
+        "steel",
+        "fairy"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-25T09:25:25.998Z"
+    },
     {
       "id": 928,
       "name": "smoliv",
@@ -121,18 +133,6 @@
       "totalStats": 518,
       "grade": "SR",
       "pulledAt": "2026-12-23T03:40:12.774Z"
-    },
-    {
-      "id": 340,
-      "name": "whiscash",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/340.png",
-      "types": [
-        "water",
-        "ground"
-      ],
-      "totalStats": 468,
-      "grade": "R",
-      "pulledAt": "2026-12-22T23:39:23.339Z"
     }
   ],
   "pokemon": {
@@ -4325,6 +4325,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-06T09:05:53.317Z",
       "lastPulledAt": "2026-10-06T09:05:53.317Z"
+    },
+    "801": {
+      "id": 801,
+      "name": "magearna",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/801.png",
+      "types": [
+        "steel",
+        "fairy"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-25T09:25:25.998Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-25T09:25:25.998Z",
+      "lastPulledAt": "2026-12-25T09:25:25.998Z"
     },
     "804": {
       "id": 804,

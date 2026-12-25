@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 432,
-  "updatedAt": "2026-12-25T16:47:17.913Z",
+  "totalPulls": 433,
+  "updatedAt": "2026-12-25T21:41:41.643Z",
   "lastPull": {
-    "id": 899,
-    "name": "wyrdeer",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/899.png",
+    "id": 674,
+    "name": "pancham",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/674.png",
     "types": [
-      "normal",
-      "psychic"
+      "fighting"
     ],
-    "totalStats": 525,
-    "grade": "SR",
-    "pulledAt": "2026-12-25T16:47:17.913Z"
+    "totalStats": 348,
+    "grade": "N",
+    "pulledAt": "2026-12-25T21:41:41.643Z"
   },
   "pulls": [
+    {
+      "id": 674,
+      "name": "pancham",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/674.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 348,
+      "grade": "N",
+      "pulledAt": "2026-12-25T21:41:41.643Z"
+    },
     {
       "id": 899,
       "name": "wyrdeer",
@@ -121,18 +131,6 @@
       "totalStats": 465,
       "grade": "R",
       "pulledAt": "2026-12-23T17:50:59.432Z"
-    },
-    {
-      "id": 652,
-      "name": "chesnaught",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/652.png",
-      "types": [
-        "grass",
-        "fighting"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-12-23T10:58:13.331Z"
     }
   ],
   "pokemon": {
@@ -3628,10 +3626,10 @@
       "totalStats": 348,
       "grade": "N",
       "pulledAt": "2026-10-24T19:49:22.468Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-24T19:49:22.468Z",
-      "lastPulledAt": "2026-10-24T19:49:22.468Z"
+      "lastPulledAt": "2026-12-25T21:41:41.643Z"
     },
     "681": {
       "id": 681,

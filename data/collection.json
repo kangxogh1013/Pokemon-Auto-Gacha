@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 431,
-  "updatedAt": "2026-12-25T09:25:25.998Z",
+  "totalPulls": 432,
+  "updatedAt": "2026-12-25T16:47:17.913Z",
   "lastPull": {
-    "id": 801,
-    "name": "magearna",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/801.png",
+    "id": 899,
+    "name": "wyrdeer",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/899.png",
     "types": [
-      "steel",
-      "fairy"
+      "normal",
+      "psychic"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-25T09:25:25.998Z"
+    "totalStats": 525,
+    "grade": "SR",
+    "pulledAt": "2026-12-25T16:47:17.913Z"
   },
   "pulls": [
+    {
+      "id": 899,
+      "name": "wyrdeer",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/899.png",
+      "types": [
+        "normal",
+        "psychic"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-25T16:47:17.913Z"
+    },
     {
       "id": 801,
       "name": "magearna",
@@ -121,18 +133,6 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-12-23T10:58:13.331Z"
-    },
-    {
-      "id": 475,
-      "name": "gallade",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/475.png",
-      "types": [
-        "psychic",
-        "fighting"
-      ],
-      "totalStats": 518,
-      "grade": "SR",
-      "pulledAt": "2026-12-23T03:40:12.774Z"
     }
   ],
   "pokemon": {
@@ -4815,10 +4815,10 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-11-21T21:11:37.866Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-21T21:11:37.866Z",
-      "lastPulledAt": "2026-12-24T02:54:10.848Z"
+      "lastPulledAt": "2026-12-25T16:47:17.913Z"
     },
     "900": {
       "id": 900,

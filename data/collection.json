@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 433,
-  "updatedAt": "2026-12-25T21:41:41.643Z",
+  "totalPulls": 434,
+  "updatedAt": "2026-12-26T01:50:27.927Z",
   "lastPull": {
-    "id": 674,
-    "name": "pancham",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/674.png",
+    "id": 7,
+    "name": "squirtle",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
     "types": [
-      "fighting"
+      "water"
     ],
-    "totalStats": 348,
+    "totalStats": 314,
     "grade": "N",
-    "pulledAt": "2026-12-25T21:41:41.643Z"
+    "pulledAt": "2026-12-26T01:50:27.927Z"
   },
   "pulls": [
+    {
+      "id": 7,
+      "name": "squirtle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 314,
+      "grade": "N",
+      "pulledAt": "2026-12-26T01:50:27.927Z"
+    },
     {
       "id": 674,
       "name": "pancham",
@@ -119,18 +130,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-12-23T22:30:25.059Z"
-    },
-    {
-      "id": 82,
-      "name": "magneton",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/82.png",
-      "types": [
-        "electric",
-        "steel"
-      ],
-      "totalStats": 465,
-      "grade": "R",
-      "pulledAt": "2026-12-23T17:50:59.432Z"
     }
   ],
   "pokemon": {
@@ -181,6 +180,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-09T19:21:57.852Z",
       "lastPulledAt": "2026-12-09T19:21:57.852Z"
+    },
+    "7": {
+      "id": 7,
+      "name": "squirtle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 314,
+      "grade": "N",
+      "pulledAt": "2026-12-26T01:50:27.927Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-26T01:50:27.927Z",
+      "lastPulledAt": "2026-12-26T01:50:27.927Z"
     },
     "9": {
       "id": 9,

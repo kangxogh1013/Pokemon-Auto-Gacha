@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 436,
-  "updatedAt": "2026-12-26T14:51:35.568Z",
+  "totalPulls": 437,
+  "updatedAt": "2026-12-26T19:15:31.259Z",
   "lastPull": {
-    "id": 202,
-    "name": "wobbuffet",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/202.png",
+    "id": 659,
+    "name": "bunnelby",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/659.png",
     "types": [
-      "psychic"
+      "normal"
     ],
-    "totalStats": 405,
-    "grade": "R",
-    "pulledAt": "2026-12-26T14:51:35.568Z"
+    "totalStats": 237,
+    "grade": "N",
+    "pulledAt": "2026-12-26T19:15:31.259Z"
   },
   "pulls": [
+    {
+      "id": 659,
+      "name": "bunnelby",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/659.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 237,
+      "grade": "N",
+      "pulledAt": "2026-12-26T19:15:31.259Z"
+    },
     {
       "id": 202,
       "name": "wobbuffet",
@@ -118,17 +129,6 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-12-24T17:10:24.015Z"
-    },
-    {
-      "id": 704,
-      "name": "goomy",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/704.png",
-      "types": [
-        "dragon"
-      ],
-      "totalStats": 300,
-      "grade": "N",
-      "pulledAt": "2026-12-24T09:57:42.317Z"
     }
   ],
   "pokemon": {
@@ -3548,10 +3548,10 @@
       "totalStats": 237,
       "grade": "N",
       "pulledAt": "2026-09-30T05:51:26.948Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-30T05:51:26.948Z",
-      "lastPulledAt": "2026-10-28T23:37:16.766Z"
+      "lastPulledAt": "2026-12-26T19:15:31.259Z"
     },
     "662": {
       "id": 662,

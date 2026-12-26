@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 437,
-  "updatedAt": "2026-12-26T19:15:31.259Z",
+  "totalPulls": 438,
+  "updatedAt": "2026-12-26T22:52:27.573Z",
   "lastPull": {
-    "id": 659,
-    "name": "bunnelby",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/659.png",
+    "id": 816,
+    "name": "sobble",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/816.png",
     "types": [
-      "normal"
+      "water"
     ],
-    "totalStats": 237,
+    "totalStats": 310,
     "grade": "N",
-    "pulledAt": "2026-12-26T19:15:31.259Z"
+    "pulledAt": "2026-12-26T22:52:27.573Z"
   },
   "pulls": [
+    {
+      "id": 816,
+      "name": "sobble",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/816.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 310,
+      "grade": "N",
+      "pulledAt": "2026-12-26T22:52:27.573Z"
+    },
     {
       "id": 659,
       "name": "bunnelby",
@@ -117,18 +128,6 @@
       "totalStats": 400,
       "grade": "R",
       "pulledAt": "2026-12-24T22:00:13.679Z"
-    },
-    {
-      "id": 937,
-      "name": "ceruledge",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/937.png",
-      "types": [
-        "fire",
-        "ghost"
-      ],
-      "totalStats": 525,
-      "grade": "SR",
-      "pulledAt": "2026-12-24T17:10:24.015Z"
     }
   ],
   "pokemon": {
@@ -4410,10 +4409,10 @@
       "totalStats": 310,
       "grade": "N",
       "pulledAt": "2026-10-09T21:18:08.639Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-09T21:18:08.639Z",
-      "lastPulledAt": "2026-10-09T21:18:08.639Z"
+      "lastPulledAt": "2026-12-26T22:52:27.573Z"
     },
     "819": {
       "id": 819,

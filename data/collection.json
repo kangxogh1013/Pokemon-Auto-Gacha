@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 441,
-  "updatedAt": "2026-12-27T16:02:50.935Z",
+  "totalPulls": 442,
+  "updatedAt": "2026-12-27T20:36:58.212Z",
   "lastPull": {
-    "id": 118,
-    "name": "goldeen",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/118.png",
+    "id": 496,
+    "name": "servine",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/496.png",
     "types": [
-      "water"
+      "grass"
     ],
-    "totalStats": 320,
-    "grade": "N",
-    "pulledAt": "2026-12-27T16:02:50.935Z"
+    "totalStats": 413,
+    "grade": "R",
+    "pulledAt": "2026-12-27T20:36:58.212Z"
   },
   "pulls": [
+    {
+      "id": 496,
+      "name": "servine",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/496.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 413,
+      "grade": "R",
+      "pulledAt": "2026-12-27T20:36:58.212Z"
+    },
     {
       "id": 118,
       "name": "goldeen",
@@ -114,18 +125,6 @@
       "totalStats": 348,
       "grade": "N",
       "pulledAt": "2026-12-25T21:41:41.643Z"
-    },
-    {
-      "id": 899,
-      "name": "wyrdeer",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/899.png",
-      "types": [
-        "normal",
-        "psychic"
-      ],
-      "totalStats": 525,
-      "grade": "SR",
-      "pulledAt": "2026-12-25T16:47:17.913Z"
     }
   ],
   "pokemon": {
@@ -2744,6 +2743,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-27T04:13:52.120Z",
       "lastPulledAt": "2026-11-27T04:13:52.120Z"
+    },
+    "496": {
+      "id": 496,
+      "name": "servine",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/496.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 413,
+      "grade": "R",
+      "pulledAt": "2026-12-27T20:36:58.212Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-27T20:36:58.212Z",
+      "lastPulledAt": "2026-12-27T20:36:58.212Z"
     },
     "498": {
       "id": 498,

@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 440,
-  "updatedAt": "2026-12-27T09:01:07.834Z",
+  "totalPulls": 441,
+  "updatedAt": "2026-12-27T16:02:50.935Z",
   "lastPull": {
-    "id": 567,
-    "name": "archeops",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/567.png",
+    "id": 118,
+    "name": "goldeen",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/118.png",
     "types": [
-      "rock",
-      "flying"
+      "water"
     ],
-    "totalStats": 567,
-    "grade": "SR",
-    "pulledAt": "2026-12-27T09:01:07.834Z"
+    "totalStats": 320,
+    "grade": "N",
+    "pulledAt": "2026-12-27T16:02:50.935Z"
   },
   "pulls": [
+    {
+      "id": 118,
+      "name": "goldeen",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/118.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 320,
+      "grade": "N",
+      "pulledAt": "2026-12-27T16:02:50.935Z"
+    },
     {
       "id": 567,
       "name": "archeops",
@@ -116,18 +126,6 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-12-25T16:47:17.913Z"
-    },
-    {
-      "id": 801,
-      "name": "magearna",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/801.png",
-      "types": [
-        "steel",
-        "fairy"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-25T09:25:25.998Z"
     }
   ],
   "pokemon": {
@@ -826,6 +824,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-27T22:21:16.644Z",
       "lastPulledAt": "2026-10-27T22:21:16.644Z"
+    },
+    "118": {
+      "id": 118,
+      "name": "goldeen",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/118.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 320,
+      "grade": "N",
+      "pulledAt": "2026-12-27T16:02:50.935Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-27T16:02:50.935Z",
+      "lastPulledAt": "2026-12-27T16:02:50.935Z"
     },
     "119": {
       "id": 119,

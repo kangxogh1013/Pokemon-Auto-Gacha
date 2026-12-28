@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 444,
-  "updatedAt": "2026-12-28T07:02:16.230Z",
+  "totalPulls": 445,
+  "updatedAt": "2026-12-28T17:40:50.660Z",
   "lastPull": {
-    "id": 1007,
-    "name": "koraidon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1007.png",
+    "id": 849,
+    "name": "toxtricity-amped",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/849.png",
     "types": [
-      "fighting",
-      "dragon"
+      "electric",
+      "poison"
     ],
-    "totalStats": 670,
-    "grade": "SSR",
-    "pulledAt": "2026-12-28T07:02:16.230Z"
+    "totalStats": 502,
+    "grade": "SR",
+    "pulledAt": "2026-12-28T17:40:50.660Z"
   },
   "pulls": [
+    {
+      "id": 849,
+      "name": "toxtricity-amped",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/849.png",
+      "types": [
+        "electric",
+        "poison"
+      ],
+      "totalStats": 502,
+      "grade": "SR",
+      "pulledAt": "2026-12-28T17:40:50.660Z"
+    },
     {
       "id": 1007,
       "name": "koraidon",
@@ -115,18 +127,6 @@
       "totalStats": 405,
       "grade": "R",
       "pulledAt": "2026-12-26T14:51:35.568Z"
-    },
-    {
-      "id": 260,
-      "name": "swampert",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/260.png",
-      "types": [
-        "water",
-        "ground"
-      ],
-      "totalStats": 535,
-      "grade": "SR",
-      "pulledAt": "2026-12-26T08:01:30.806Z"
     }
   ],
   "pokemon": {
@@ -4703,6 +4703,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-05T18:55:14.328Z",
       "lastPulledAt": "2026-11-05T18:55:14.328Z"
+    },
+    "849": {
+      "id": 849,
+      "name": "toxtricity-amped",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/849.png",
+      "types": [
+        "electric",
+        "poison"
+      ],
+      "totalStats": 502,
+      "grade": "SR",
+      "pulledAt": "2026-12-28T17:40:50.660Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-28T17:40:50.660Z",
+      "lastPulledAt": "2026-12-28T17:40:50.660Z"
     },
     "851": {
       "id": 851,

@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 442,
-  "updatedAt": "2026-12-27T20:36:58.212Z",
+  "totalPulls": 443,
+  "updatedAt": "2026-12-28T00:17:32.241Z",
   "lastPull": {
-    "id": 496,
-    "name": "servine",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/496.png",
+    "id": 938,
+    "name": "tadbulb",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/938.png",
     "types": [
-      "grass"
+      "electric"
     ],
-    "totalStats": 413,
-    "grade": "R",
-    "pulledAt": "2026-12-27T20:36:58.212Z"
+    "totalStats": 272,
+    "grade": "N",
+    "pulledAt": "2026-12-28T00:17:32.241Z"
   },
   "pulls": [
+    {
+      "id": 938,
+      "name": "tadbulb",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/938.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 272,
+      "grade": "N",
+      "pulledAt": "2026-12-28T00:17:32.241Z"
+    },
     {
       "id": 496,
       "name": "servine",
@@ -114,17 +125,6 @@
       "totalStats": 314,
       "grade": "N",
       "pulledAt": "2026-12-26T01:50:27.927Z"
-    },
-    {
-      "id": 674,
-      "name": "pancham",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/674.png",
-      "types": [
-        "fighting"
-      ],
-      "totalStats": 348,
-      "grade": "N",
-      "pulledAt": "2026-12-25T21:41:41.643Z"
     }
   ],
   "pokemon": {
@@ -5136,6 +5136,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-24T17:10:24.015Z",
       "lastPulledAt": "2026-12-24T17:10:24.015Z"
+    },
+    "938": {
+      "id": 938,
+      "name": "tadbulb",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/938.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 272,
+      "grade": "N",
+      "pulledAt": "2026-12-28T00:17:32.241Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-28T00:17:32.241Z",
+      "lastPulledAt": "2026-12-28T00:17:32.241Z"
     },
     "939": {
       "id": 939,

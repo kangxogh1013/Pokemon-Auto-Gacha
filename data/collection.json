@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 443,
-  "updatedAt": "2026-12-28T00:17:32.241Z",
+  "totalPulls": 444,
+  "updatedAt": "2026-12-28T07:02:16.230Z",
   "lastPull": {
-    "id": 938,
-    "name": "tadbulb",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/938.png",
+    "id": 1007,
+    "name": "koraidon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1007.png",
     "types": [
-      "electric"
+      "fighting",
+      "dragon"
     ],
-    "totalStats": 272,
-    "grade": "N",
-    "pulledAt": "2026-12-28T00:17:32.241Z"
+    "totalStats": 670,
+    "grade": "SSR",
+    "pulledAt": "2026-12-28T07:02:16.230Z"
   },
   "pulls": [
+    {
+      "id": 1007,
+      "name": "koraidon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1007.png",
+      "types": [
+        "fighting",
+        "dragon"
+      ],
+      "totalStats": 670,
+      "grade": "SSR",
+      "pulledAt": "2026-12-28T07:02:16.230Z"
+    },
     {
       "id": 938,
       "name": "tadbulb",
@@ -114,17 +127,6 @@
       "totalStats": 535,
       "grade": "SR",
       "pulledAt": "2026-12-26T08:01:30.806Z"
-    },
-    {
-      "id": 7,
-      "name": "squirtle",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 314,
-      "grade": "N",
-      "pulledAt": "2026-12-26T01:50:27.927Z"
     }
   ],
   "pokemon": {
@@ -5496,6 +5498,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-10T08:27:59.885Z",
       "lastPulledAt": "2026-12-10T08:27:59.885Z"
+    },
+    "1007": {
+      "id": 1007,
+      "name": "koraidon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1007.png",
+      "types": [
+        "fighting",
+        "dragon"
+      ],
+      "totalStats": 670,
+      "grade": "SSR",
+      "pulledAt": "2026-12-28T07:02:16.230Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-28T07:02:16.230Z",
+      "lastPulledAt": "2026-12-28T07:02:16.230Z"
     },
     "1008": {
       "id": 1008,

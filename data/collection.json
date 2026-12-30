@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 449,
-  "updatedAt": "2026-12-29T22:28:57.466Z",
+  "totalPulls": 450,
+  "updatedAt": "2026-12-30T02:57:51.551Z",
   "lastPull": {
-    "id": 1004,
-    "name": "chi-yu",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1004.png",
+    "id": 539,
+    "name": "sawk",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/539.png",
     "types": [
-      "dark",
-      "fire"
+      "fighting"
     ],
-    "totalStats": 570,
-    "grade": "SR",
-    "pulledAt": "2026-12-29T22:28:57.466Z"
+    "totalStats": 465,
+    "grade": "R",
+    "pulledAt": "2026-12-30T02:57:51.551Z"
   },
   "pulls": [
+    {
+      "id": 539,
+      "name": "sawk",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/539.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 465,
+      "grade": "R",
+      "pulledAt": "2026-12-30T02:57:51.551Z"
+    },
     {
       "id": 1004,
       "name": "chi-yu",
@@ -116,18 +126,6 @@
       "totalStats": 320,
       "grade": "N",
       "pulledAt": "2026-12-27T16:02:50.935Z"
-    },
-    {
-      "id": 567,
-      "name": "archeops",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/567.png",
-      "types": [
-        "rock",
-        "flying"
-      ],
-      "totalStats": 567,
-      "grade": "SR",
-      "pulledAt": "2026-12-27T09:01:07.834Z"
     }
   ],
   "pokemon": {
@@ -2928,6 +2926,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-10T21:35:00.838Z",
       "lastPulledAt": "2026-10-10T21:35:00.838Z"
+    },
+    "539": {
+      "id": 539,
+      "name": "sawk",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/539.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 465,
+      "grade": "R",
+      "pulledAt": "2026-12-30T02:57:51.551Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-30T02:57:51.551Z",
+      "lastPulledAt": "2026-12-30T02:57:51.551Z"
     },
     "540": {
       "id": 540,

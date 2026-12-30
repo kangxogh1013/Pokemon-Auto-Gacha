@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 451,
-  "updatedAt": "2026-12-30T10:32:28.167Z",
+  "totalPulls": 452,
+  "updatedAt": "2026-12-30T17:59:18.273Z",
   "lastPull": {
-    "id": 616,
-    "name": "shelmet",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/616.png",
+    "id": 408,
+    "name": "cranidos",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/408.png",
     "types": [
-      "bug"
+      "rock"
     ],
-    "totalStats": 305,
+    "totalStats": 350,
     "grade": "N",
-    "pulledAt": "2026-12-30T10:32:28.167Z"
+    "pulledAt": "2026-12-30T17:59:18.273Z"
   },
   "pulls": [
+    {
+      "id": 408,
+      "name": "cranidos",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/408.png",
+      "types": [
+        "rock"
+      ],
+      "totalStats": 350,
+      "grade": "N",
+      "pulledAt": "2026-12-30T17:59:18.273Z"
+    },
     {
       "id": 616,
       "name": "shelmet",
@@ -115,17 +126,6 @@
       "totalStats": 272,
       "grade": "N",
       "pulledAt": "2026-12-28T00:17:32.241Z"
-    },
-    {
-      "id": 496,
-      "name": "servine",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/496.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 413,
-      "grade": "R",
-      "pulledAt": "2026-12-27T20:36:58.212Z"
     }
   ],
   "pokemon": {
@@ -2293,6 +2293,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-29T02:53:52.445Z",
       "lastPulledAt": "2026-10-29T02:53:52.445Z"
+    },
+    "408": {
+      "id": 408,
+      "name": "cranidos",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/408.png",
+      "types": [
+        "rock"
+      ],
+      "totalStats": 350,
+      "grade": "N",
+      "pulledAt": "2026-12-30T17:59:18.273Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-30T17:59:18.273Z",
+      "lastPulledAt": "2026-12-30T17:59:18.273Z"
     },
     "410": {
       "id": 410,

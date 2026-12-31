@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 454,
-  "updatedAt": "2026-12-31T03:50:50.028Z",
+  "totalPulls": 455,
+  "updatedAt": "2026-12-31T11:52:01.330Z",
   "lastPull": {
-    "id": 950,
-    "name": "klawf",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/950.png",
+    "id": 780,
+    "name": "drampa",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/780.png",
     "types": [
-      "rock"
+      "normal",
+      "dragon"
     ],
-    "totalStats": 450,
+    "totalStats": 485,
     "grade": "R",
-    "pulledAt": "2026-12-31T03:50:50.028Z"
+    "pulledAt": "2026-12-31T11:52:01.330Z"
   },
   "pulls": [
+    {
+      "id": 780,
+      "name": "drampa",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/780.png",
+      "types": [
+        "normal",
+        "dragon"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-31T11:52:01.330Z"
+    },
     {
       "id": 950,
       "name": "klawf",
@@ -114,18 +127,6 @@
       "totalStats": 505,
       "grade": "SR",
       "pulledAt": "2026-12-29T01:17:27.165Z"
-    },
-    {
-      "id": 849,
-      "name": "toxtricity-amped",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/849.png",
-      "types": [
-        "electric",
-        "poison"
-      ],
-      "totalStats": 502,
-      "grade": "SR",
-      "pulledAt": "2026-12-28T17:40:50.660Z"
     }
   ],
   "pokemon": {
@@ -4390,6 +4391,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-20T18:56:07.629Z",
       "lastPulledAt": "2026-12-20T18:56:07.629Z"
+    },
+    "780": {
+      "id": 780,
+      "name": "drampa",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/780.png",
+      "types": [
+        "normal",
+        "dragon"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-31T11:52:01.330Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-31T11:52:01.330Z",
+      "lastPulledAt": "2026-12-31T11:52:01.330Z"
     },
     "783": {
       "id": 783,

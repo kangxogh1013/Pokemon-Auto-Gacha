@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 458,
-  "updatedAt": "2027-01-01T07:58:55.439Z",
+  "totalPulls": 459,
+  "updatedAt": "2027-01-01T16:34:23.771Z",
   "lastPull": {
-    "id": 120,
-    "name": "staryu",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/120.png",
+    "id": 653,
+    "name": "fennekin",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/653.png",
     "types": [
-      "water"
+      "fire"
     ],
-    "totalStats": 340,
+    "totalStats": 307,
     "grade": "N",
-    "pulledAt": "2027-01-01T07:58:55.439Z"
+    "pulledAt": "2027-01-01T16:34:23.771Z"
   },
   "pulls": [
+    {
+      "id": 653,
+      "name": "fennekin",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/653.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 307,
+      "grade": "N",
+      "pulledAt": "2027-01-01T16:34:23.771Z"
+    },
     {
       "id": 120,
       "name": "staryu",
@@ -114,18 +125,6 @@
       "totalStats": 465,
       "grade": "R",
       "pulledAt": "2026-12-30T02:57:51.551Z"
-    },
-    {
-      "id": 1004,
-      "name": "chi-yu",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1004.png",
-      "types": [
-        "dark",
-        "fire"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-12-29T22:28:57.466Z"
     }
   ],
   "pokemon": {
@@ -3669,6 +3668,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-25T06:43:25.948Z",
       "lastPulledAt": "2026-12-23T10:58:13.331Z"
+    },
+    "653": {
+      "id": 653,
+      "name": "fennekin",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/653.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 307,
+      "grade": "N",
+      "pulledAt": "2027-01-01T16:34:23.771Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-01T16:34:23.771Z",
+      "lastPulledAt": "2027-01-01T16:34:23.771Z"
     },
     "656": {
       "id": 656,

@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 459,
-  "updatedAt": "2027-01-01T16:34:23.771Z",
+  "totalPulls": 460,
+  "updatedAt": "2027-01-01T22:26:47.358Z",
   "lastPull": {
-    "id": 653,
-    "name": "fennekin",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/653.png",
+    "id": 223,
+    "name": "remoraid",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/223.png",
     "types": [
-      "fire"
+      "water"
     ],
-    "totalStats": 307,
+    "totalStats": 300,
     "grade": "N",
-    "pulledAt": "2027-01-01T16:34:23.771Z"
+    "pulledAt": "2027-01-01T22:26:47.358Z"
   },
   "pulls": [
+    {
+      "id": 223,
+      "name": "remoraid",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/223.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2027-01-01T22:26:47.358Z"
+    },
     {
       "id": 653,
       "name": "fennekin",
@@ -114,17 +125,6 @@
       "totalStats": 305,
       "grade": "N",
       "pulledAt": "2026-12-30T10:32:28.167Z"
-    },
-    {
-      "id": 539,
-      "name": "sawk",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/539.png",
-      "types": [
-        "fighting"
-      ],
-      "totalStats": 465,
-      "grade": "R",
-      "pulledAt": "2026-12-30T02:57:51.551Z"
     }
   ],
   "pokemon": {
@@ -1425,6 +1425,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-06T02:47:37.775Z",
       "lastPulledAt": "2026-12-06T02:47:37.775Z"
+    },
+    "223": {
+      "id": 223,
+      "name": "remoraid",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/223.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2027-01-01T22:26:47.358Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-01T22:26:47.358Z",
+      "lastPulledAt": "2027-01-01T22:26:47.358Z"
     },
     "224": {
       "id": 224,

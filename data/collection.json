@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 457,
-  "updatedAt": "2027-01-01T00:54:45.529Z",
+  "totalPulls": 458,
+  "updatedAt": "2027-01-01T07:58:55.439Z",
   "lastPull": {
-    "id": 917,
-    "name": "tarountula",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/917.png",
+    "id": 120,
+    "name": "staryu",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/120.png",
     "types": [
-      "bug"
+      "water"
     ],
-    "totalStats": 210,
+    "totalStats": 340,
     "grade": "N",
-    "pulledAt": "2027-01-01T00:54:45.529Z"
+    "pulledAt": "2027-01-01T07:58:55.439Z"
   },
   "pulls": [
+    {
+      "id": 120,
+      "name": "staryu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/120.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 340,
+      "grade": "N",
+      "pulledAt": "2027-01-01T07:58:55.439Z"
+    },
     {
       "id": 917,
       "name": "tarountula",
@@ -115,17 +126,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-12-29T22:28:57.466Z"
-    },
-    {
-      "id": 372,
-      "name": "shelgon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/372.png",
-      "types": [
-        "dragon"
-      ],
-      "totalStats": 420,
-      "grade": "R",
-      "pulledAt": "2026-12-29T16:44:33.446Z"
     }
   ],
   "pokemon": {
@@ -880,10 +880,10 @@
       "totalStats": 340,
       "grade": "N",
       "pulledAt": "2026-11-25T11:44:43.257Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-25T11:44:43.257Z",
-      "lastPulledAt": "2026-11-25T11:44:43.257Z"
+      "lastPulledAt": "2027-01-01T07:58:55.439Z"
     },
     "121": {
       "id": 121,
